@@ -19,20 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-DATA CARVE-OUT — NOT COVERED BY THE MIT LICENSE ABOVE
--------------------------------------------------------------------------------
-
-The MIT License applies to the original source code of Wraeclast Companion.
-
-It does not relicense bundled data:
-
-- Portions of skill_guide_data.json that are derived from poe2db.tw gem
-  metadata remain under Creative Commons Attribution-NonCommercial-ShareAlike
-  3.0 Unported (CC BY-NC-SA 3.0). Those portions may not be used commercially,
-  and derivative data must keep the same licence. See THIRD_PARTY_NOTICES.md.
-- Passive skill tree data derived from Grinding Gear Games' official
-  poe2-skilltree-export remains subject to Grinding Gear Games' terms.
-- This product isn't affiliated with or endorsed by Grinding Gear Games in
-  any way.

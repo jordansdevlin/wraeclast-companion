@@ -13,7 +13,7 @@ Translations were made for Wraeclast Companion with Grok Bot, and more languages
 
 ## Quick Start (3 Steps — No Python Needed)
 
-1. **Download** `Wraeclast-Companion.exe` from the [Releases](../../releases) page.
+1. **Download** [Wraeclast-Companion.exe](https://github.com/jordansdevlin/wraeclast-companion/releases/download/v0.9.0-beta/Wraeclast-Companion.exe) from the [Releases](../../releases) page.
 2. **Double-click** `Wraeclast-Companion.exe` (put it anywhere you like — Desktop, Downloads, or its own folder).
    - **Windows SmartScreen notice:** Because this is a free, unsigned community release, Windows Defender SmartScreen may show *"Windows protected your PC"*. Click **More info** → **Run anyway**. You can also verify the file's SHA-256 checksum published on the Releases page, or inspect/build from the open source code in this repository.
 3. **Play Path of Exile 2 in Windowed Fullscreen (or Windowed) mode**, hover over any item, and press **F5** to price-check it — or turn on the **Hotkey Strip** (**Ctrl+F9**) to click any tool with your mouse!
@@ -142,7 +142,7 @@ You can tell us about a bug, an idea, a translation, or a price that looks wrong
 
 Posting on GitHub needs a **free GitHub account**. If you do not have one, you can create it at [github.com/signup](https://github.com/signup).
 
-A form that does **not** need an account is coming. Placeholder link: [no-account feedback form — coming soon](#feedback--bug-reports).
+A feedback form that does **not** need an account is planned, but it is not available yet.
 
 You can also use [Discussions](https://github.com/jordansdevlin/wraeclast-companion/discussions) for general chat.
 

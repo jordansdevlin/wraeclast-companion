@@ -79,3 +79,18 @@ In accordance with LGPL-3.0, the full source code and build script (`build/build
 The original source code of Wraeclast Companion is under the MIT License. Copyright (c) 2026 Jordan Devlin and contributors. See `LICENSE`.
 
 The MIT License does not cover bundled data. Portions of `skill_guide_data.json` derived from poe2db.tw remain under CC BY-NC-SA 3.0.
+
+## Data carve-out
+
+The MIT License applies to the original source code of Wraeclast Companion.
+
+It does not relicense bundled data:
+
+- Portions of skill_guide_data.json that are derived from poe2db.tw gem
+  metadata remain under Creative Commons Attribution-NonCommercial-ShareAlike
+  3.0 Unported (CC BY-NC-SA 3.0). Those portions may not be used commercially,
+  and derivative data must keep the same licence. See THIRD_PARTY_NOTICES.md.
+- Passive skill tree data derived from Grinding Gear Games' official
+  poe2-skilltree-export remains subject to Grinding Gear Games' terms.
+- This product isn't affiliated with or endorsed by Grinding Gear Games in
+  any way.
