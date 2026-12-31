@@ -23,6 +23,9 @@ Translations were made for Wraeclast Companion with Grok Bot, and more languages
 > **Disclaimer:** This product isn't affiliated with or endorsed by Grinding Gear Games in any way.  
 > **Built with Grok Bot.**
 
+> [!WARNING]
+> **Known bugs (31 Dec 2026):** there are a couple of bugs we know about. The menu dropdown can spawn multiple pages, and the Skill & Gem selector isn't working at the moment. We've taken note and they'll be fixed in a future update. Thanks for your patience!
+
 <p align="center"><strong>Contents</strong></p>
 
 <p align="center">
