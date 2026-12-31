@@ -4,6 +4,12 @@ title: "[Feedback] "
 labels: ["feedback"]
 body:
 
+  - type: markdown
+    attributes:
+      value: |-
+        ### ❖ Share an idea
+
+        G'day! I'm not the brightest spark, so I'd love your input. Tell me what's working, what's confusing, or what you'd like to see added.
   - type: dropdown
     id: area
     attributes:

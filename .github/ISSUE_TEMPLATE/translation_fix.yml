@@ -4,6 +4,12 @@ title: "[Translation] "
 labels: ["translation"]
 body:
 
+  - type: markdown
+    attributes:
+      value: |-
+        ### ❖ Help light the way in your language
+
+        G'day! Thanks for helping with translations. Write your suggestion in whichever language you're most comfortable with.
   - type: dropdown
     id: area
     attributes:

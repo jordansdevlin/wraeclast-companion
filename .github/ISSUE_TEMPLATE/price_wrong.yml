@@ -4,6 +4,12 @@ title: "[Price] "
 labels: ["price"]
 body:
 
+  - type: markdown
+    attributes:
+      value: |-
+        ### ❖ A price looks off?
+
+        G'day! Spotted a price, trend, or value that doesn't look right? Let me know what you saw.
   - type: dropdown
     id: area
     attributes:
