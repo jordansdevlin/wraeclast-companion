@@ -262,7 +262,10 @@ class TestClickableHotkeyStrip(unittest.TestCase):
         resize.event_generate("<B1-Motion>", x=42, y=17, rootx=rx+40, rooty=ry+15)
         resize.event_generate("<ButtonRelease-1>", x=42, y=17, rootx=rx+40, rooty=ry+15)
         w.update()
-        self.assertEqual((ov.SETTINGS["strip_width"], ov.SETTINGS["strip_height"]), (width+40, height+15))
+        # The strip never grows past the screen, so expect the clamp on small CI displays.
+        self.assertEqual((ov.SETTINGS["strip_width"], ov.SETTINGS["strip_height"]),
+                         (max(220, w.winfo_reqwidth(), min(width+40, w.winfo_screenwidth())),
+                          max(32, w.winfo_reqheight(), min(height+15, w.winfo_screenheight()))))
 
         ov.SETTINGS["feat_hotkey_strip"] = False
         a.sync_hotkey_strip()
@@ -270,7 +273,7 @@ class TestClickableHotkeyStrip(unittest.TestCase):
         a.sync_hotkey_strip()
         a.strip_win.update()
         self.assertEqual((a.strip_win.winfo_x(), a.strip_win.winfo_y()), (x+30, y+20))
-        self.assertEqual((a.strip_win.winfo_width(), a.strip_win.winfo_height()), (width+40, height+15))
+        self.assertEqual((a.strip_win.winfo_width(), a.strip_win.winfo_height()), (ov.SETTINGS["strip_width"], ov.SETTINGS["strip_height"]))
 
     def test_rtl_vertical_layout_and_live_bindings(self):
         a = self.app
