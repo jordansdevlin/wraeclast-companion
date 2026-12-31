@@ -30,7 +30,9 @@ jobs:
         run: python -m py_compile poe2_overlay.py poe2_features.py
 
       - name: Run release and unit test suites
+        shell: bash
         run: |
+          set -euo pipefail
           python tests/test_release.py
           python tests/test_beta_languages.py
           python tests/test_skill_guide.py

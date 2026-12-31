@@ -120,7 +120,10 @@ class TestBetaLanguages(unittest.TestCase):
                 self.assertEqual(selected, [code])
                 settings_text = walk(self.app.settings_win.win)
                 label = f"{meta['native']} ({meta['english']})"
-                self.assertIn(label, settings_text)
+                # Right-to-left languages are drawn in visual order, so accept the shaped label too.
+                shown_labels = {label, ov.rtl_shape(label, code)}
+                self.assertTrue(shown_labels & set(settings_text),
+                                f"Language label missing for {code}: {label!r}")
                 click = ov.tr("Click a language to switch.")
                 allowed = {click, ov.rtl_shape(click, code)}
                 self.assertTrue(allowed & set(settings_text), f"Language picker hint missing for {code}")
@@ -219,8 +222,15 @@ print("startup fallback ok")
 """
         for code in ("ur", "ta"):
             with self.subTest(language=code):
-                result = subprocess.run([sys.executable, "-c", script, str(ROOT), code],
-                                        capture_output=True, text=True, timeout=60)
+                # The class patches Thread.start so the app stays quiet. On Windows,
+                # subprocess uses threads to read the child output, so pause that patch.
+                self.thread_patch.stop()
+                try:
+                    result = subprocess.run([sys.executable, "-c", script, str(ROOT), code],
+                                            capture_output=True, text=True, encoding="utf-8",
+                                            errors="replace", timeout=60)
+                finally:
+                    self.thread_patch.start()
                 self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
                 self.assertIn("startup fallback ok", result.stdout)
 
