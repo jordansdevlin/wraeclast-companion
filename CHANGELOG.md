@@ -17,3 +17,6 @@ All notable changes to **Wraeclast Companion** are documented here.
 
 ### Changed
 - **Beta language selection:** the public beta includes 38 languages. Translations were made for Wraeclast Companion with Grok Bot, and more languages are coming soon. Saved settings for an unavailable language now fall back to English.
+
+### Fixed
+- **Hotkey Strip on smaller screens:** when every strip button is shown, the horizontal strip wraps onto extra rows so it stays fully on screen on 1024, 1280 and 1366 pixel-wide displays. The strip is also kept inside the screen if a saved position would place it past the edge.

@@ -59,7 +59,6 @@ PRICE_NOTE_STYLE = "auto"  # "auto" = keep whatever note style the item already 
 # ----------------------------------------------------------------------------
 
 APP_VERSION = "0.9.0-beta"
-# Placeholder until the GitHub repository address is chosen.
 REPO_URL = "https://github.com/jordansdevlin/wraeclast-companion"
 BOX_W = 460
 CACHE_VERSION = 4
@@ -7956,11 +7955,7 @@ class App:
         self._bind_strip_drag(body)
         self._render_hotkey_strip()
         w.update_idletasks()
-        width = max(220, w.winfo_reqwidth(), int(SETTINGS.get("strip_width") or 0))
-        height = max(32, w.winfo_reqheight(), int(SETTINGS.get("strip_height") or 0))
-        x, y = SETTINGS.get("strip_x"), SETTINGS.get("strip_y")
-        x = max(10, ((w.winfo_screenwidth() or 1920) - width) // 2) if x is None else int(x)
-        w.geometry(_geometry(x, 8 if y is None else int(y), width, height))
+        self._place_strip_on_screen(w, keep_position=False)
         w.bind("<Map>", lambda e: self._set_strip_window_style(w) if e.widget is w else None, add="+")
         w.deiconify()
         w.update_idletasks()
@@ -7972,6 +7967,92 @@ class App:
                 self._strip_timer = w.after(150, poll)
 
         self._strip_timer = w.after(150, poll)
+
+
+    def _strip_monitor(self, w):
+        """Monitor rectangle (left, top, right, bottom) that the strip belongs on."""
+        try:
+            monitors = list_monitors(w)
+        except Exception:
+            monitors = []
+        if not monitors:
+            return (0, 0, max(1, w.winfo_screenwidth() or 1920), max(1, w.winfo_screenheight() or 1080))
+        sx, sy = SETTINGS.get("strip_x"), SETTINGS.get("strip_y")
+        if sx is None:
+            return monitors[0]
+        try:
+            return monitor_for_rect(int(sx), int(sy if sy is not None else 8), 1, 1, monitors)
+        except Exception:
+            return monitors[0]
+
+    def _fit_strip_layout(self):
+        """Wrap a horizontal strip onto extra rows when one row would be wider than the monitor."""
+        body = getattr(self, "strip_body", None)
+        w = getattr(self, "strip_win", None)
+        if body is None or w is None or not body.winfo_exists():
+            return
+        horiz = (SETTINGS.get("strip_orientation") or "horizontal") == "horizontal"
+        if not horiz:
+            return
+        body.update_idletasks()
+        left, top, right, bottom = self._strip_monitor(w)
+        avail = max(220, right - left)
+        if w.winfo_reqwidth() <= avail:
+            return
+        rtl = is_rtl()
+        move = getattr(self, "strip_move_grip", None)
+        resize = getattr(self, "strip_resize_grip", None)
+        chips = [chip for chip in self.strip_buttons.values() if chip.winfo_exists()]
+        ordered = ([move] if move is not None else []) + chips + ([resize] if resize is not None else [])
+        for widget in ordered:
+            widget.pack_forget()
+        # Each row is its own frame. A shared grid would size every column to the
+        # widest button in that column on any row, which can stay wider than the screen.
+        chrome = (body.winfo_reqwidth() - sum(widget.winfo_reqwidth() for widget in ordered))
+        limit = max(180, avail - max(0, chrome) - 2)
+        rows = [[]]
+        used = 0
+        for widget in ordered:
+            widget.update_idletasks()
+            need = widget.winfo_reqwidth() + 6
+            if rows[-1] and used + need > limit:
+                rows.append([])
+                used = 0
+            rows[-1].append(widget)
+            used += need
+        side = "right" if rtl else "left"
+        self.strip_rows = []
+        for row in rows:
+            line = tk.Frame(body, bg=UI_BG, bd=0, highlightthickness=0)
+            line.pack(side="top", anchor="e" if rtl else "w", pady=1)
+            self.strip_rows.append(line)
+            for widget in row:
+                widget.pack(in_=line, side=side, padx=2 if widget in chips else ((0, 3) if widget is move else (3, 0)), fill="both", expand=True)
+        body.update_idletasks()
+
+    def _place_strip_on_screen(self, w, keep_position=False):
+        """Size the strip and keep the whole window inside its monitor."""
+        w.update_idletasks()
+        left, top, right, bottom = self._strip_monitor(w)
+        mon_w, mon_h = max(1, right - left), max(1, bottom - top)
+        width = max(220, w.winfo_reqwidth(), int(SETTINGS.get("strip_width") or 0))
+        height = max(32, w.winfo_reqheight(), int(SETTINGS.get("strip_height") or 0))
+        width = min(width, mon_w)
+        height = min(height, mon_h)
+        if keep_position:
+            x, y = w.winfo_x(), w.winfo_y()
+        else:
+            sx, sy = SETTINGS.get("strip_x"), SETTINGS.get("strip_y")
+            if sx is None:
+                x = left + max(0, (mon_w - width) // 2)
+            else:
+                x = int(sx)
+            y = 8 if sy is None else int(sy)
+            if sy is None:
+                y = top + 8
+        x = min(max(left, int(x)), left + max(0, mon_w - width))
+        y = min(max(top, int(y)), top + max(0, mon_h - height))
+        w.geometry(_geometry(x, y, width, height))
 
     def _bind_strip_drag(self, widget, resize=False):
         w = self.strip_win
@@ -8088,12 +8169,10 @@ class App:
         self._bind_strip_drag(resize, resize=True)
         apply_fonts(body)
         self._update_strip_states()
+        self._fit_strip_layout()
         w = getattr(self, "strip_win", None)
         if w is not None and w.winfo_ismapped():
-            w.update_idletasks()
-            width = max(220, w.winfo_reqwidth(), int(SETTINGS.get("strip_width") or 0))
-            height = max(32, w.winfo_reqheight(), int(SETTINGS.get("strip_height") or 0))
-            w.geometry(f"{width}x{height}")
+            self._place_strip_on_screen(w, keep_position=True)
 
     def _strip_is_active(self, action):
         panel = self._STRIP_PANELS.get(action)

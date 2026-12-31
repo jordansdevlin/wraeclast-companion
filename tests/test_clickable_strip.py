@@ -272,7 +272,12 @@ class TestClickableHotkeyStrip(unittest.TestCase):
         ov.SETTINGS["feat_hotkey_strip"] = True
         a.sync_hotkey_strip()
         a.strip_win.update()
-        self.assertEqual((a.strip_win.winfo_x(), a.strip_win.winfo_y()), (x+30, y+20))
+        # Reopening keeps the dragged position, unless that would push the strip off a small screen.
+        shown = a.strip_win
+        expect_x = min(x+30, max(0, shown.winfo_screenwidth() - shown.winfo_width()))
+        expect_y = min(y+20, max(0, shown.winfo_screenheight() - shown.winfo_height()))
+        self.assertEqual((shown.winfo_x(), shown.winfo_y()), (expect_x, expect_y))
+        self.assertEqual((ov.SETTINGS["strip_x"], ov.SETTINGS["strip_y"]), (x+30, y+20))
         self.assertEqual((a.strip_win.winfo_width(), a.strip_win.winfo_height()), (ov.SETTINGS["strip_width"], ov.SETTINGS["strip_height"]))
 
     def test_rtl_vertical_layout_and_live_bindings(self):
@@ -290,6 +295,44 @@ class TestClickableHotkeyStrip(unittest.TestCase):
         a.strip_win.update()
         b = a.strip_buttons
         self.assertLess(b["price_copy"].winfo_y(), b["craft"].winfo_y())
+
+
+    def test_full_strip_fits_laptop_screen_widths(self):
+        """A full horizontal strip wraps onto extra rows instead of hanging off 1024/1280/1366 screens."""
+        a = self.app
+        all_actions = [action for action, _ in ov.HOTKEY_ACTIONS]
+        for screen_w, screen_h in ((1024, 768), (1280, 720), (1366, 768), (1920, 1080), (2560, 1440)):
+            for lang in ("en", "de", "ar"):
+                with self.subTest(screen=screen_w, lang=lang):
+                    ov.set_language(lang)
+                    ov.SETTINGS["strip_orientation"] = "horizontal"
+                    ov.SETTINGS["strip_actions"] = list(all_actions)
+                    ov.SETTINGS["strip_width"] = None
+                    ov.SETTINGS["strip_height"] = None
+                    ov.SETTINGS["strip_x"] = None
+                    ov.SETTINGS["strip_y"] = 8
+                    monitor = (0, 0, screen_w, screen_h)
+                    with mock.patch.object(a, "_strip_monitor", return_value=monitor):
+                        ov.SETTINGS["feat_hotkey_strip"] = False
+                        a.sync_hotkey_strip()
+                        ov.SETTINGS["feat_hotkey_strip"] = True
+                        a.sync_hotkey_strip()
+                        w = a.strip_win
+                        w.update()
+                        self.assertLessEqual(w.winfo_reqwidth(), screen_w)
+                        self.assertLessEqual(w.winfo_width(), screen_w)
+                        self.assertGreaterEqual(w.winfo_x(), 0)
+                        self.assertLessEqual(w.winfo_x() + w.winfo_width(), screen_w)
+                        for chip in a.strip_buttons.values():
+                            self.assertGreaterEqual(chip.winfo_rootx(), w.winfo_rootx())
+                            self.assertLessEqual(chip.winfo_rootx() + chip.winfo_width(),
+                                                 w.winfo_rootx() + w.winfo_width())
+                        rows = {chip.winfo_y() for chip in a.strip_buttons.values()}
+                        if screen_w >= 1920 and lang == "en":
+                            self.assertEqual(len(rows), 1)
+                        if screen_w <= 1366 and lang in ("en", "de"):
+                            self.assertGreaterEqual(len(rows), 2)
+        ov.set_language("en")
 
     def test_windows_style_is_interactive_and_nonactivating(self):
         import ctypes
