@@ -1,0 +1,3513 @@
+{
+  "meta": {
+    "patch": "1.0.1 (Conquerors of Wraeclast)",
+    "updated": "2026-12-31",
+    "built_with": "Built with Grok Bot",
+    "disclaimer": "Independent fan tool. Not affiliated with or endorsed by Grinding Gear Games.",
+    "sources": [
+      {
+        "name": "GGG Official Passive Skill Tree Export",
+        "url": "https://github.com/grindinggear/poe2-skilltree-export",
+        "note": "Official passive node names and stats"
+      },
+      {
+        "name": "poe2db.tw",
+        "url": "https://poe2db.tw/us/",
+        "note": "Gem tiers, requirements, tags and mechanics (wiki content CC BY-NC-SA 3.0; original curated summaries used here)"
+      },
+      {
+        "name": "Maxroll PoE 2 Guides",
+        "url": "https://maxroll.gg/poe2/build-guides",
+        "note": "External guide links only"
+      },
+      {
+        "name": "Mobalytics PoE 2 Builds",
+        "url": "https://mobalytics.gg/poe-2/builds",
+        "note": "External guide links only"
+      }
+    ],
+    "excluded": "Does not use poe.ninja internal builds/profiles API."
+  },
+  "classes": {
+    "Warrior": {
+      "ascendancies": [
+        "Titan",
+        "Warbringer",
+        "Smith of Kitava"
+      ],
+      "basic": false
+    },
+    "Ranger": {
+      "ascendancies": [
+        "Deadeye",
+        "Pathfinder"
+      ],
+      "basic": false
+    },
+    "Monk": {
+      "ascendancies": [
+        "Invoker",
+        "Acolyte of Chayula",
+        "Martial Artist"
+      ],
+      "basic": false
+    },
+    "Witch": {
+      "ascendancies": [
+        "Infernalist",
+        "Blood Mage",
+        "Lich",
+        "Abyssal Lich"
+      ],
+      "basic": true
+    },
+    "Sorceress": {
+      "ascendancies": [
+        "Stormweaver",
+        "Chronomancer",
+        "Disciple of Varashta"
+      ],
+      "basic": true
+    },
+    "Mercenary": {
+      "ascendancies": [
+        "Witchhunter",
+        "Gemling Legionnaire",
+        "Tactician"
+      ],
+      "basic": true
+    },
+    "Huntress": {
+      "ascendancies": [
+        "Amazon",
+        "Ritualist",
+        "Spirit Walker"
+      ],
+      "basic": true
+    },
+    "Druid": {
+      "ascendancies": [
+        "Shaman",
+        "Oracle"
+      ],
+      "basic": true
+    }
+  },
+  "weapons": [
+    [
+      "mace_2h",
+      "Two-Handed Mace"
+    ],
+    [
+      "mace_1h",
+      "One-Handed Mace & Shield"
+    ],
+    [
+      "bow",
+      "Bow"
+    ],
+    [
+      "quarterstaff",
+      "Quarterstaff"
+    ],
+    [
+      "crossbow",
+      "Crossbow"
+    ],
+    [
+      "wand",
+      "Wand / Staff"
+    ],
+    [
+      "sceptre",
+      "Sceptre"
+    ],
+    [
+      "spear",
+      "Spear"
+    ]
+  ],
+  "goals": [
+    [
+      "balanced",
+      "Balanced"
+    ],
+    [
+      "max_dps",
+      "Max DPS"
+    ],
+    [
+      "stun",
+      "Heavy Stun"
+    ],
+    [
+      "fire_fissure",
+      "Fire Fissures"
+    ],
+    [
+      "armour_break",
+      "Armour Break"
+    ],
+    [
+      "tanky",
+      "Tanky / Armour"
+    ],
+    [
+      "thorns",
+      "Thorns"
+    ],
+    [
+      "fast_clear",
+      "Fast Clearing"
+    ],
+    [
+      "bossing",
+      "Bossing"
+    ],
+    [
+      "crit",
+      "Critical Hits"
+    ],
+    [
+      "poison",
+      "Poison / DoT"
+    ],
+    [
+      "freeze",
+      "Freeze / Cold"
+    ],
+    [
+      "minions",
+      "Minions"
+    ]
+  ],
+  "gems": {
+    "Volcanic Fissure": {
+      "name": "Volcanic Fissure",
+      "kind": "skill",
+      "tier": 7,
+      "req_level": 22,
+      "req_attr": "Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "tags": [
+        "Attack",
+        "Melee",
+        "Slam",
+        "AoE",
+        "Fire",
+        "Duration",
+        "Fissure"
+      ],
+      "conversion": "80% Physical to Fire",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace"
+      ],
+      "goals": [
+        "fire_fissure",
+        "max_dps",
+        "fast_clear",
+        "stun"
+      ],
+      "basic": false,
+      "verdict": "Strong Fire fissure starter from level 22 — pair with a second Slam to detonate the fissures.",
+      "role": "Primary area clear and boss setup. Lays down Molten Fissures that erupt when hit by any different Slam.",
+      "supports_by_stage": {
+        "early": [
+          "Fire Attunement",
+          "Martial Tempo",
+          "Magnified Effect"
+        ],
+        "mid": [
+          "Devastate",
+          "Fist of War I",
+          "Fire Attunement"
+        ],
+        "endgame": [
+          "Devastate",
+          "Fist of War I",
+          "Primal Armament"
+        ]
+      },
+      "combos": [
+        "Rolling Slam or Sunder (different Slam triggers fissure aftershocks)",
+        "Forge Hammer (stacks fissures)",
+        "Seismic Cry / Infernal Cry"
+      ],
+      "passives": [
+        "Split the Earth",
+        "Devastation",
+        "Splitting Ground",
+        "The Molten One's Gift",
+        "Overheating Blow"
+      ],
+      "catch": "Skip Brutality I — it kills the 80% Fire damage. Don't take Mountain Splitter: it ignores fissure skills. Needs a different Slam to trigger aftershocks.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Reshaping a gem with the Hooded One resets added Jeweller's Orb sockets. Hold Greater Jeweller's Orbs until you settle on your endgame slam."
+    },
+    "Sunder": {
+      "name": "Sunder",
+      "kind": "skill",
+      "tier": 9,
+      "req_level": 31,
+      "req_attr": "Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "tags": [
+        "Attack",
+        "Melee",
+        "Slam",
+        "AoE",
+        "Physical",
+        "Payoff"
+      ],
+      "conversion": "100% Physical",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace"
+      ],
+      "goals": [
+        "max_dps",
+        "fast_clear",
+        "armour_break",
+        "bossing"
+      ],
+      "basic": false,
+      "verdict": "Huge physical payoff slam from level 31 — hits like a truck on Fully Broken Armour.",
+      "role": "Long-range line-clearing Slam and boss payoff. Applies Sundered Armour when hitting Fully Broken Armour.",
+      "supports_by_stage": {
+        "early": [
+          "Heavy Swing",
+          "Fist of War I",
+          "Martial Tempo"
+        ],
+        "mid": [
+          "Fist of War I",
+          "Heavy Swing",
+          "Brutality I"
+        ],
+        "endgame": [
+          "Fist of War I",
+          "Heavy Swing",
+          "Concentrated Effect"
+        ]
+      },
+      "combos": [
+        "Armour Breaker (sets up Fully Broken Armour first)",
+        "Volcanic Fissure (Sunder triggers Molten Fissures)",
+        "Seismic Cry"
+      ],
+      "passives": [
+        "Split the Earth",
+        "Skullcrusher",
+        "Crushing Impacts",
+        "Mountain Splitter",
+        "The Molten One's Gift"
+      ],
+      "catch": "Sunder cannot break armour itself — pair it with Armour Breaker or Devastate. Slow windup (+0.7s attack time).",
+      "skip": [],
+      "switch_cost": "Reshaping a gem with the Hooded One resets added Jeweller's Orb sockets. Keep Rolling Slam until Sunder has its supports ready."
+    },
+    "Forge Hammer": {
+      "name": "Forge Hammer",
+      "kind": "skill",
+      "tier": 9,
+      "req_level": 31,
+      "req_attr": "Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "tags": [
+        "Attack",
+        "Melee",
+        "Slam",
+        "AoE",
+        "Fire",
+        "Duration",
+        "Fissure"
+      ],
+      "conversion": "Physical + Fire",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace"
+      ],
+      "goals": [
+        "fire_fissure",
+        "bossing",
+        "max_dps",
+        "stun"
+      ],
+      "basic": false,
+      "verdict": "Heavy Fire fissure nuke at level 31 — best used on bosses and rares during a Heavy Stun window.",
+      "role": "Cooldown Fire Slam (8s cooldown) that creates Molten Fissures and hits for massive base damage.",
+      "supports_by_stage": {
+        "early": [
+          "Fire Attunement",
+          "Magnified Effect",
+          "Concentrated Effect"
+        ],
+        "mid": [
+          "Devastate",
+          "Fist of War I",
+          "Fire Attunement"
+        ],
+        "endgame": [
+          "Devastate",
+          "Fist of War I",
+          "Primal Armament"
+        ]
+      },
+      "combos": [
+        "Volcanic Fissure",
+        "Sunder or Rolling Slam (triggers fissure aftershocks)",
+        "Infernal Cry"
+      ],
+      "passives": [
+        "Split the Earth",
+        "Devastation",
+        "Cataclysm",
+        "The Molten One's Gift",
+        "Overheating Blow"
+      ],
+      "catch": "8-second cooldown — don't rely on it as your only clear skill. Skip Brutality I and Mountain Splitter.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Reshaping a gem with the Hooded One resets added Jeweller's Orb sockets."
+    },
+    "Rolling Slam": {
+      "name": "Rolling Slam",
+      "kind": "skill",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "tags": [
+        "Attack",
+        "Melee",
+        "Slam",
+        "AoE",
+        "Physical"
+      ],
+      "conversion": "100% Physical",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace",
+        "warrior_shield"
+      ],
+      "goals": [
+        "stun",
+        "balanced",
+        "fast_clear"
+      ],
+      "basic": false,
+      "verdict": "Reliable level-1 stun starter — primes packs for Boneshatter and triggers fissures later.",
+      "role": "Two-hit moving Slam that builds Heavy Stun quickly and triggers Molten Fissures.",
+      "supports_by_stage": {
+        "early": [
+          "Overpower",
+          "Martial Tempo",
+          "Heavy Swing"
+        ],
+        "mid": [
+          "Devastate",
+          "Overpower",
+          "Fist of War I"
+        ],
+        "endgame": [
+          "Devastate",
+          "Fist of War I",
+          "Close Combat"
+        ]
+      },
+      "combos": [
+        "Boneshatter (finishes primed enemies)",
+        "Volcanic Fissure (triggers aftershocks)"
+      ],
+      "passives": [
+        "Skullcrusher",
+        "Split the Earth",
+        "Breaking Blows",
+        "Crushing Impacts"
+      ],
+      "catch": "Long +1.0s attack time feels clunky without attack speed or animation cancelling into Boneshatter.",
+      "skip": [],
+      "switch_cost": "Don't invest Greater Jeweller's Orbs if you plan to swap to Sunder or Volcanic Fissure later; reshaping resets sockets."
+    },
+    "Boneshatter": {
+      "name": "Boneshatter",
+      "kind": "skill",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "tags": [
+        "Attack",
+        "Melee",
+        "Strike",
+        "AoE",
+        "Physical"
+      ],
+      "conversion": "100% Physical",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace",
+        "warrior_shield"
+      ],
+      "goals": [
+        "stun",
+        "fast_clear",
+        "balanced"
+      ],
+      "basic": false,
+      "verdict": "Best early pack-clearing finisher — detonate enemies primed for stun to blow up the whole screen.",
+      "role": "Strike payoff that triggers a Heavy Stun shockwave on enemies primed for stun.",
+      "supports_by_stage": {
+        "early": [
+          "Magnified Effect",
+          "Martial Tempo",
+          "Heavy Swing"
+        ],
+        "mid": [
+          "Devastate",
+          "Magnified Effect",
+          "Close Combat"
+        ],
+        "endgame": [
+          "Devastate",
+          "Magnified Effect",
+          "Heavy Swing"
+        ]
+      },
+      "combos": [
+        "Rolling Slam (primes enemies for stun)",
+        "Armour Breaker",
+        "Herald of Ash"
+      ],
+      "passives": [
+        "Skullcrusher",
+        "Breaking Blows",
+        "Crushing Impacts",
+        "Guided Hand"
+      ],
+      "catch": "It's a Strike, not a Slam — Split the Earth and Mountain Splitter do not trigger on Boneshatter.",
+      "skip": [
+        "Fist of War I"
+      ],
+      "switch_cost": "Reshaping a gem with the Hooded One resets added Jeweller's Orb sockets."
+    },
+    "Earthquake": {
+      "name": "Earthquake",
+      "kind": "skill",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "tags": [
+        "Attack",
+        "Melee",
+        "Slam",
+        "AoE",
+        "Physical",
+        "Duration"
+      ],
+      "conversion": "100% Physical",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace"
+      ],
+      "goals": [
+        "stun",
+        "fast_clear",
+        "fire_fissure"
+      ],
+      "basic": false,
+      "verdict": "Low-mana Slam for jagged ground and fissure triggers while levelling.",
+      "role": "Delayed-aftershock Slam that slows enemies and sets off Molten Fissures.",
+      "supports_by_stage": {
+        "early": [
+          "Magnified Effect",
+          "Overpower",
+          "Martial Tempo"
+        ],
+        "mid": [
+          "Fist of War I",
+          "Magnified Effect",
+          "Devastate"
+        ],
+        "endgame": [
+          "Fist of War I",
+          "Aftershock",
+          "Concentrated Effect"
+        ]
+      },
+      "combos": [
+        "Volcanic Fissure",
+        "Boneshatter"
+      ],
+      "passives": [
+        "Split the Earth",
+        "Earthbreaker",
+        "Skullcrusher"
+      ],
+      "catch": "The delayed eruption feels slow on fast packs unless you pair it with Reduced Duration or another slam.",
+      "skip": [],
+      "switch_cost": "Reshaping a gem with the Hooded One resets added Jeweller's Orb sockets."
+    },
+    "Armour Breaker": {
+      "name": "Armour Breaker",
+      "kind": "skill",
+      "tier": 3,
+      "req_level": 6,
+      "req_attr": "Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "tags": [
+        "Attack",
+        "Melee",
+        "Strike",
+        "AoE",
+        "Physical"
+      ],
+      "conversion": "100% Physical",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace",
+        "warrior_shield"
+      ],
+      "goals": [
+        "armour_break",
+        "bossing",
+        "fire_fissure",
+        "max_dps"
+      ],
+      "basic": false,
+      "verdict": "Your cleanest way to Fully Break Armour from level 6 — works before the enemy is even stunned.",
+      "role": "Fast Strike utility skill that strips enemy Armour to enable Sunder and The Molten One's Gift.",
+      "supports_by_stage": {
+        "early": [
+          "Armour Demolisher I",
+          "Martial Tempo",
+          "Rage"
+        ],
+        "mid": [
+          "Armour Demolisher I",
+          "Martial Tempo",
+          "Rage"
+        ],
+        "endgame": [
+          "Armour Demolisher I",
+          "Martial Tempo",
+          "Rage"
+        ]
+      },
+      "combos": [
+        "Sunder (consumes/amplifies Broken Armour)",
+        "Volcanic Fissure + The Molten One's Gift"
+      ],
+      "passives": [
+        "The Molten One's Gift",
+        "Pile On",
+        "Imploding Impacts"
+      ],
+      "catch": "Utility skill, not a main damage skill. Don't waste a 5-link on it — 2 or 3 supports is plenty.",
+      "skip": [
+        "Fist of War I"
+      ],
+      "switch_cost": "Cheap to keep at 2-3 sockets. Reshaping any gem resets Jeweller's sockets."
+    },
+    "Seismic Cry": {
+      "name": "Seismic Cry",
+      "kind": "skill",
+      "tier": 11,
+      "req_level": 41,
+      "req_attr": "Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "tags": [
+        "Warcry",
+        "AoE",
+        "Physical",
+        "Nova"
+      ],
+      "conversion": "100% Physical",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace",
+        "warrior_shield"
+      ],
+      "goals": [
+        "stun",
+        "fire_fissure",
+        "bossing",
+        "max_dps"
+      ],
+      "basic": false,
+      "verdict": "Mandatory level-41 Titan warcry — triggers Heavy Stuns, empowers your next Slam, and pops fissures.",
+      "role": "Warcry that Heavy Stuns primed enemies and guarantees an Aftershock on your next Slam.",
+      "supports_by_stage": {
+        "early": [
+          "Magnified Effect",
+          "Overpower",
+          "Rage"
+        ],
+        "mid": [
+          "Magnified Effect",
+          "Rage",
+          "Overpower"
+        ],
+        "endgame": [
+          "Magnified Effect",
+          "Rage",
+          "Concentrated Effect"
+        ]
+      },
+      "combos": [
+        "Sunder",
+        "Volcanic Fissure (with Kaom's Roar)",
+        "Forge Hammer"
+      ],
+      "passives": [
+        "Kaom's Roar",
+        "Skullcrusher",
+        "Crushing Impacts",
+        "Guided Hand"
+      ],
+      "catch": "8-second cooldown unless you Heavy Stun an enemy with it — time it on primed targets.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Reshaping a gem with the Hooded One resets added Jeweller's Orb sockets."
+    },
+    "Infernal Cry": {
+      "name": "Infernal Cry",
+      "kind": "skill",
+      "tier": 5,
+      "req_level": 14,
+      "req_attr": "Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "tags": [
+        "Warcry",
+        "AoE",
+        "Fire"
+      ],
+      "conversion": "Adds Fire",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace"
+      ],
+      "goals": [
+        "fire_fissure",
+        "bossing",
+        "max_dps"
+      ],
+      "basic": false,
+      "verdict": "Strong boss-burst warcry for Fire or hybrid slams — empowers your next Attack with extra Fire damage.",
+      "role": "Damage-boosting Warcry that adds Fire damage to your next Slam and triggers fissures with Kaom's Roar.",
+      "supports_by_stage": {
+        "early": [
+          "Magnified Effect",
+          "Rage",
+          "Fire Attunement"
+        ],
+        "mid": [
+          "Magnified Effect",
+          "Rage",
+          "Fire Attunement"
+        ],
+        "endgame": [
+          "Magnified Effect",
+          "Rage",
+          "Fire Attunement"
+        ]
+      },
+      "combos": [
+        "Volcanic Fissure",
+        "Forge Hammer",
+        "Hammer of the Gods"
+      ],
+      "passives": [
+        "Kaom's Roar",
+        "The Molten One's Gift",
+        "Overheating Blow"
+      ],
+      "catch": "Worth pressing before big hits on rares and bosses, not every white pack.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Reshaping a gem with the Hooded One resets added Jeweller's Orb sockets."
+    },
+    "Hammer of the Gods": {
+      "name": "Hammer of the Gods",
+      "kind": "skill",
+      "tier": 13,
+      "req_level": 52,
+      "req_attr": "Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "tags": [
+        "Attack",
+        "Melee",
+        "Slam",
+        "AoE",
+        "Physical"
+      ],
+      "conversion": "100% Physical",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace"
+      ],
+      "goals": [
+        "bossing",
+        "max_dps",
+        "stun"
+      ],
+      "basic": false,
+      "verdict": "Massive single-target boss nuke at level 52 — drop it inside a Heavy Stun + Broken Armour window.",
+      "role": "High-cooldown boss execution Slam that multiplies Skullcrusher and Crushing Impacts.",
+      "supports_by_stage": {
+        "early": [
+          "Heavy Swing",
+          "Fist of War I",
+          "Concentrated Effect"
+        ],
+        "mid": [
+          "Heavy Swing",
+          "Fist of War I",
+          "Concentrated Effect"
+        ],
+        "endgame": [
+          "Heavy Swing",
+          "Fist of War I",
+          "Concentrated Effect"
+        ]
+      },
+      "combos": [
+        "Seismic Cry / Infernal Cry",
+        "Armour Breaker",
+        "Skullcrusher + Crushing Impacts"
+      ],
+      "passives": [
+        "Skullcrusher",
+        "Crushing Impacts",
+        "Guided Hand",
+        "Overheating Blow"
+      ],
+      "catch": "Long cooldown — purely a boss/rare delete button, not a clearing skill.",
+      "skip": [],
+      "switch_cost": "Reshaping a gem with the Hooded One resets added Jeweller's Orb sockets."
+    },
+    "Lightning Arrow": {
+      "name": "Lightning Arrow",
+      "kind": "skill",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "Dex",
+      "weapons": [
+        "bow"
+      ],
+      "tags": [
+        "Attack",
+        "Projectile",
+        "AoE",
+        "Lightning",
+        "Chaining"
+      ],
+      "conversion": "80% Physical to Lightning",
+      "spirit_cost": 0,
+      "archetypes": [
+        "ranger_bow"
+      ],
+      "goals": [
+        "fast_clear",
+        "max_dps",
+        "crit"
+      ],
+      "basic": false,
+      "verdict": "Top-tier Ranger skill from level 1 all the way to endgame — fast, clean, and scales smoothly.",
+      "role": "Primary Bow clearing attack; fires chaining lightning beams on hit and detonates Lightning Rods.",
+      "supports_by_stage": {
+        "early": [
+          "Martial Tempo",
+          "Lightning Infusion",
+          "Scattershot"
+        ],
+        "mid": [
+          "Martial Tempo",
+          "Lightning Infusion",
+          "Primal Armament"
+        ],
+        "endgame": [
+          "Martial Tempo",
+          "Primal Armament",
+          "Lightning Infusion"
+        ]
+      },
+      "combos": [
+        "Lightning Rod (boss DPS multiplier)",
+        "Herald of Thunder",
+        "Voltaic Mark"
+      ],
+      "passives": [
+        "Master Fletching",
+        "Quick Fingers",
+        "Stormkeeper",
+        "Her Final Bite"
+      ],
+      "catch": "Skip Brutality I — 80% of its damage is Lightning. Single-target feels weak without Lightning Rod.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Safe to invest Jeweller's Orbs early if you stay Lightning. Reshaping resets sockets."
+    },
+    "Lightning Rod": {
+      "name": "Lightning Rod",
+      "kind": "skill",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "Dex",
+      "weapons": [
+        "bow"
+      ],
+      "tags": [
+        "Attack",
+        "Projectile",
+        "AoE",
+        "Lightning",
+        "Duration"
+      ],
+      "conversion": "100% Lightning",
+      "spirit_cost": 0,
+      "archetypes": [
+        "ranger_bow"
+      ],
+      "goals": [
+        "bossing",
+        "max_dps",
+        "fast_clear"
+      ],
+      "basic": false,
+      "verdict": "Mandatory boss-killer partner for Lightning Arrow from level 1.",
+      "role": "Plants lightning rods in the ground that chain-burst every time Lightning Arrow hits nearby.",
+      "supports_by_stage": {
+        "early": [
+          "Scattershot",
+          "Concentrated Effect",
+          "Lightning Infusion"
+        ],
+        "mid": [
+          "Scattershot",
+          "Concentrated Effect",
+          "Primal Armament"
+        ],
+        "endgame": [
+          "Scattershot",
+          "Concentrated Effect",
+          "Primal Armament"
+        ]
+      },
+      "combos": [
+        "Lightning Arrow (detonates the rods)",
+        "Barrage (plants multiple rods at once)"
+      ],
+      "passives": [
+        "Stormkeeper",
+        "Master Fletching",
+        "Quick Fingers"
+      ],
+      "catch": "Needs another Lightning skill to trigger it quickly — don't use it alone.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Reshaping a gem with the Hooded One resets added Jeweller's Orb sockets."
+    },
+    "Gas Arrow": {
+      "name": "Gas Arrow",
+      "kind": "skill",
+      "tier": 7,
+      "req_level": 22,
+      "req_attr": "Dex",
+      "weapons": [
+        "bow"
+      ],
+      "tags": [
+        "Attack",
+        "Projectile",
+        "AoE",
+        "Chaos",
+        "Fire",
+        "Duration"
+      ],
+      "conversion": "Chaos Poison / Fire Detonation",
+      "spirit_cost": 0,
+      "archetypes": [
+        "ranger_bow"
+      ],
+      "goals": [
+        "poison",
+        "fast_clear",
+        "bossing"
+      ],
+      "basic": false,
+      "verdict": "Core level-22 Poison Bow engine — melts packs and bosses with overlapping poison clouds.",
+      "role": "Creates toxic clouds that constantly apply Poison (or explode if ignited).",
+      "supports_by_stage": {
+        "early": [
+          "Scattershot",
+          "Comorbidity",
+          "Deadly Poison"
+        ],
+        "mid": [
+          "Scattershot",
+          "Comorbidity",
+          "Deadly Poison"
+        ],
+        "endgame": [
+          "Scattershot",
+          "Comorbidity",
+          "Magnified Effect"
+        ]
+      },
+      "combos": [
+        "Toxic Growth (absorbs poison for burst)",
+        "Poisonburst Arrow",
+        "Flame Wall (if playing Fire detonation)"
+      ],
+      "passives": [
+        "First Sting",
+        "Crippling Toxins",
+        "Stacking Toxins",
+        "Master Fletching"
+      ],
+      "catch": "Fire/Ignite explodes the cloud and stops its poison ticks — don't mix Ignite if you're scaling Poison.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Wait until level 22 to switch from Lightning Arrow so you don't waste Jeweller's Orbs."
+    },
+    "Poisonburst Arrow": {
+      "name": "Poisonburst Arrow",
+      "kind": "skill",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "Dex",
+      "weapons": [
+        "bow"
+      ],
+      "tags": [
+        "Attack",
+        "Projectile",
+        "AoE",
+        "Chaos"
+      ],
+      "conversion": "Physical + Chaos Poison",
+      "spirit_cost": 0,
+      "archetypes": [
+        "ranger_bow"
+      ],
+      "goals": [
+        "poison",
+        "fast_clear"
+      ],
+      "basic": false,
+      "verdict": "Solid early Poison starter until Gas Arrow unlocks at level 22.",
+      "role": "Fires an arrow that bursts into a small poison cloud on impact.",
+      "supports_by_stage": {
+        "early": [
+          "Deadly Poison",
+          "Comorbidity",
+          "Martial Tempo"
+        ],
+        "mid": [
+          "Deadly Poison",
+          "Comorbidity",
+          "Scattershot"
+        ],
+        "endgame": [
+          "Comorbidity",
+          "Deadly Poison",
+          "Martial Tempo"
+        ]
+      },
+      "combos": [
+        "Toxic Growth",
+        "Gas Arrow"
+      ],
+      "passives": [
+        "First Sting",
+        "Crippling Toxins",
+        "Stacking Toxins"
+      ],
+      "catch": "Usually outclassed by Gas Arrow at level 22 for both clear and poison uptime.",
+      "skip": [],
+      "switch_cost": "Don't spend Greater Jeweller's Orbs before deciding between Gas Arrow and Poisonburst."
+    },
+    "Glacial Cascade": {
+      "name": "Glacial Cascade",
+      "kind": "skill",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "Dex/Int",
+      "weapons": [
+        "quarterstaff"
+      ],
+      "tags": [
+        "Attack",
+        "Melee",
+        "AoE",
+        "Cold",
+        "Payoff"
+      ],
+      "conversion": "Physical to Cold",
+      "spirit_cost": 0,
+      "archetypes": [
+        "monk_quarterstaff"
+      ],
+      "goals": [
+        "freeze",
+        "fast_clear",
+        "balanced"
+      ],
+      "basic": false,
+      "verdict": "Best Act 1 Monk starter — safe mid-range cold wave until Ice Strike unlocks at level 14.",
+      "role": "Mid-range Cold fissure wave that chills and freezes packs before they reach you.",
+      "supports_by_stage": {
+        "early": [
+          "Cold Infusion",
+          "Martial Tempo",
+          "Magnified Effect"
+        ],
+        "mid": [
+          "Cold Infusion",
+          "Concentrated Effect",
+          "Primal Armament"
+        ],
+        "endgame": [
+          "Primal Armament",
+          "Cold Infusion",
+          "Concentrated Effect"
+        ]
+      },
+      "combos": [
+        "Tempest Bell (level 6)",
+        "Herald of Ice (level 10)"
+      ],
+      "passives": [
+        "One with the River",
+        "Perpetual Freeze",
+        "Breath of Ice"
+      ],
+      "catch": "Sweet spot is at the tip of the wave — point-blank hits deal less damage. Swap to Ice Strike at 14.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Keep at 2-3 sockets if swapping to Ice Strike at level 14; reshaping resets sockets."
+    },
+    "Ice Strike": {
+      "name": "Ice Strike",
+      "kind": "skill",
+      "tier": 5,
+      "req_level": 14,
+      "req_attr": "Dex/Int",
+      "weapons": [
+        "quarterstaff"
+      ],
+      "tags": [
+        "Attack",
+        "Melee",
+        "Strike",
+        "AoE",
+        "Cold"
+      ],
+      "conversion": "80% Physical to Cold",
+      "spirit_cost": 0,
+      "archetypes": [
+        "monk_quarterstaff"
+      ],
+      "goals": [
+        "freeze",
+        "max_dps",
+        "fast_clear",
+        "crit"
+      ],
+      "basic": false,
+      "verdict": "Premier Cold Monk main skill from level 14 to endgame — freezes bosses and shatters screens.",
+      "role": "Fast 3-hit Cold Strike combo with a small dash that builds Freeze and Tempest Bell combo.",
+      "supports_by_stage": {
+        "early": [
+          "Martial Tempo",
+          "Cold Infusion",
+          "Ice Bite"
+        ],
+        "mid": [
+          "Martial Tempo",
+          "Primal Armament",
+          "Ice Bite"
+        ],
+        "endgame": [
+          "Martial Tempo",
+          "Primal Armament",
+          "Concentrated Effect"
+        ]
+      },
+      "combos": [
+        "Tempest Bell (massive boss multiplier)",
+        "Herald of Ice (screen-wide shatter chain)"
+      ],
+      "passives": [
+        "One with the River",
+        "Martial Artistry",
+        "Perpetual Freeze",
+        "Breath of Ice",
+        "Whirling Assault"
+      ],
+      "catch": "Needs both Dex and Int — watch gear swaps so supports don't disable. Skip Brutality I.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Safe to invest Jeweller's Orbs once you commit to Cold Monk."
+    },
+    "Tempest Flurry": {
+      "name": "Tempest Flurry",
+      "kind": "skill",
+      "tier": 5,
+      "req_level": 14,
+      "req_attr": "Dex/Int",
+      "weapons": [
+        "quarterstaff"
+      ],
+      "tags": [
+        "Attack",
+        "Melee",
+        "Strike",
+        "AoE",
+        "Lightning"
+      ],
+      "conversion": "Physical to Lightning",
+      "spirit_cost": 0,
+      "archetypes": [
+        "monk_quarterstaff"
+      ],
+      "goals": [
+        "max_dps",
+        "fast_clear",
+        "crit"
+      ],
+      "basic": false,
+      "verdict": "Blazing-fast Lightning Monk alternative to Ice Strike — crazy attack speed and Bell triggers.",
+      "role": "Rapid Lightning Strike combo that shocks enemies and rings Tempest Bell nonstop.",
+      "supports_by_stage": {
+        "early": [
+          "Martial Tempo",
+          "Lightning Infusion",
+          "Primal Armament"
+        ],
+        "mid": [
+          "Martial Tempo",
+          "Primal Armament",
+          "Lightning Infusion"
+        ],
+        "endgame": [
+          "Martial Tempo",
+          "Primal Armament",
+          "Close Combat"
+        ]
+      },
+      "combos": [
+        "Tempest Bell",
+        "Herald of Thunder",
+        "Charged Staff"
+      ],
+      "passives": [
+        "Whirling Assault",
+        "Martial Artistry",
+        "Stormkeeper",
+        "Overwhelming Strike"
+      ],
+      "catch": "Less defensive safety than Ice Strike's Freeze — keep Evasion/ES high.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Reshaping a gem with the Hooded One resets added Jeweller's Orb sockets."
+    },
+    "Tempest Bell": {
+      "name": "Tempest Bell",
+      "kind": "skill",
+      "tier": 3,
+      "req_level": 6,
+      "req_attr": "Dex/Int",
+      "weapons": [
+        "quarterstaff"
+      ],
+      "tags": [
+        "Attack",
+        "Melee",
+        "AoE",
+        "Duration"
+      ],
+      "conversion": "Copies elemental ailments",
+      "spirit_cost": 0,
+      "archetypes": [
+        "monk_quarterstaff"
+      ],
+      "goals": [
+        "bossing",
+        "max_dps",
+        "freeze",
+        "crit"
+      ],
+      "basic": false,
+      "verdict": "Mandatory Monk boss-melter from level 6 — drop it on rares and hammer it with Ice Strike or Tempest Flurry.",
+      "role": "Combo-charged bell that unleashes shockwaves every time your strikes hit it.",
+      "supports_by_stage": {
+        "early": [
+          "Close Combat",
+          "Rage",
+          "Concentrated Effect"
+        ],
+        "mid": [
+          "Close Combat",
+          "Concentrated Effect",
+          "Overpower"
+        ],
+        "endgame": [
+          "Close Combat",
+          "Concentrated Effect",
+          "Heavy Swing"
+        ]
+      },
+      "combos": [
+        "Ice Strike",
+        "Tempest Flurry"
+      ],
+      "passives": [
+        "Martial Artistry",
+        "Whirling Assault",
+        "Overwhelming Strike"
+      ],
+      "catch": "Requires building 4 Combo with strikes first — always pair with Ice Strike or Tempest Flurry.",
+      "skip": [],
+      "switch_cost": "Reshaping a gem with the Hooded One resets added Jeweller's Orb sockets."
+    },
+    "Herald of Ash": {
+      "name": "Herald of Ash",
+      "kind": "spirit",
+      "tier": 4,
+      "req_level": 10,
+      "req_attr": "Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h",
+        "bow",
+        "quarterstaff"
+      ],
+      "tags": [
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Fire",
+        "Herald"
+      ],
+      "conversion": "Overkill Fire Burn",
+      "spirit_cost": 30,
+      "archetypes": [
+        "warrior_2h_mace"
+      ],
+      "goals": [
+        "fire_fissure",
+        "fast_clear",
+        "max_dps"
+      ],
+      "basic": false,
+      "verdict": "Easy 30-Spirit clear boost for big-hitting mace builds — overkill damage ignites nearby enemies.",
+      "role": "Persistent Spirit buff (30 Spirit) that turns big single hits into AoE Fire overkill burns.",
+      "supports_by_stage": {
+        "early": [
+          "Magnified Effect",
+          "Fire Attunement",
+          "Concentrated Effect"
+        ],
+        "mid": [
+          "Magnified Effect",
+          "Fire Attunement",
+          "Concentrated Effect"
+        ],
+        "endgame": [
+          "Magnified Effect",
+          "Fire Attunement",
+          "Concentrated Effect"
+        ]
+      },
+      "combos": [
+        "Boneshatter",
+        "Sunder",
+        "Volcanic Fissure"
+      ],
+      "passives": [
+        "The Molten One's Gift",
+        "Overheating Blow"
+      ],
+      "catch": "Reserves 30 Spirit — requires an Uncut Spirit Gem, not an Uncut Skill Gem. Weak on bosses with no adds.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Requires Uncut Spirit Gem. Reshaping resets Jeweller's sockets."
+    },
+    "Herald of Ice": {
+      "name": "Herald of Ice",
+      "kind": "spirit",
+      "tier": 4,
+      "req_level": 10,
+      "req_attr": "Dex/Int",
+      "weapons": [
+        "quarterstaff",
+        "bow"
+      ],
+      "tags": [
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Cold",
+        "Herald"
+      ],
+      "conversion": "Cold Shatter Explosion",
+      "spirit_cost": 30,
+      "archetypes": [
+        "monk_quarterstaff"
+      ],
+      "goals": [
+        "freeze",
+        "fast_clear"
+      ],
+      "basic": false,
+      "verdict": "Best 30-Spirit clearing buff for Cold Monk — shattering a frozen enemy explodes the pack.",
+      "role": "Persistent Spirit buff (30 Spirit) that chains Cold explosions when you Shatter frozen targets.",
+      "supports_by_stage": {
+        "early": [
+          "Magnified Effect",
+          "Cold Infusion",
+          "Ice Bite"
+        ],
+        "mid": [
+          "Magnified Effect",
+          "Cold Infusion",
+          "Primal Armament"
+        ],
+        "endgame": [
+          "Magnified Effect",
+          "Primal Armament",
+          "Cold Infusion"
+        ]
+      },
+      "combos": [
+        "Ice Strike",
+        "Glacial Cascade"
+      ],
+      "passives": [
+        "Perpetual Freeze",
+        "Breath of Ice",
+        "One with the River"
+      ],
+      "catch": "Only triggers on Shatter (killing a Frozen enemy). Needs 30 Spirit and an Uncut Spirit Gem.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Requires Uncut Spirit Gem. Reshaping resets Jeweller's sockets."
+    },
+    "Herald of Thunder": {
+      "name": "Herald of Thunder",
+      "kind": "spirit",
+      "tier": 4,
+      "req_level": 10,
+      "req_attr": "Dex",
+      "weapons": [
+        "bow",
+        "quarterstaff"
+      ],
+      "tags": [
+        "Buff",
+        "Persistent",
+        "AoE",
+        "Lightning",
+        "Herald"
+      ],
+      "conversion": "Lightning Bolts",
+      "spirit_cost": 30,
+      "archetypes": [
+        "ranger_bow",
+        "monk_quarterstaff"
+      ],
+      "goals": [
+        "fast_clear",
+        "max_dps"
+      ],
+      "basic": false,
+      "verdict": "Great 30-Spirit clear aura for Lightning Arrow and Tempest Flurry.",
+      "role": "Persistent Spirit buff (30 Spirit) that calls down Lightning bolts after killing Shocked enemies.",
+      "supports_by_stage": {
+        "early": [
+          "Lightning Infusion",
+          "Magnified Effect",
+          "Primal Armament"
+        ],
+        "mid": [
+          "Lightning Infusion",
+          "Primal Armament",
+          "Magnified Effect"
+        ],
+        "endgame": [
+          "Primal Armament",
+          "Lightning Infusion",
+          "Concentrated Effect"
+        ]
+      },
+      "combos": [
+        "Lightning Arrow",
+        "Tempest Flurry"
+      ],
+      "passives": [
+        "Stormkeeper"
+      ],
+      "catch": "Needs 30 Spirit and reliable Shock kills to stay active. Requires an Uncut Spirit Gem.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Requires Uncut Spirit Gem. Reshaping resets Jeweller's sockets."
+    },
+    "Scavenged Plating": {
+      "name": "Scavenged Plating",
+      "kind": "spirit",
+      "tier": 4,
+      "req_level": 10,
+      "req_attr": "Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Armour",
+        "Thorns"
+      ],
+      "conversion": "None",
+      "spirit_cost": 30,
+      "archetypes": [
+        "warrior_2h_mace",
+        "warrior_shield"
+      ],
+      "goals": [
+        "tanky",
+        "thorns",
+        "armour_break"
+      ],
+      "basic": false,
+      "verdict": "Smart 30-Spirit defensive pick if you break armour — grants stacking More Armour and Thorns.",
+      "role": "Persistent Spirit buff (30 Spirit) that rewards Fully Breaking Armour with extra Armour and Thorns.",
+      "supports_by_stage": {
+        "early": [
+          "Magnified Effect"
+        ],
+        "mid": [
+          "Magnified Effect"
+        ],
+        "endgame": [
+          "Magnified Effect"
+        ]
+      },
+      "combos": [
+        "Armour Breaker",
+        "Devastate",
+        "Thorns shield builds"
+      ],
+      "passives": [
+        "Unbreakable",
+        "Revenge",
+        "The Molten One's Gift"
+      ],
+      "catch": "Only stacks when you break enemy Armour — useless without Armour Breaker or Devastate.",
+      "skip": [],
+      "switch_cost": "Requires Uncut Spirit Gem."
+    },
+    "Wind Dancer": {
+      "name": "Wind Dancer",
+      "kind": "spirit",
+      "tier": 4,
+      "req_level": 10,
+      "req_attr": "Dex",
+      "weapons": [
+        "bow",
+        "quarterstaff"
+      ],
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Evasion"
+      ],
+      "conversion": "None",
+      "spirit_cost": 30,
+      "archetypes": [
+        "ranger_bow",
+        "monk_quarterstaff"
+      ],
+      "goals": [
+        "tanky",
+        "fast_clear",
+        "balanced"
+      ],
+      "basic": false,
+      "verdict": "Core 30-Spirit survival aura for Ranger and Monk — big Evasion boost and knockback if hit.",
+      "role": "Persistent Spirit buff (30 Spirit) granting stacking More Evasion.",
+      "supports_by_stage": {
+        "early": [
+          "Blind"
+        ],
+        "mid": [
+          "Blind"
+        ],
+        "endgame": [
+          "Blind"
+        ]
+      },
+      "combos": [
+        "Any Evasion Bow or Quarterstaff build"
+      ],
+      "passives": [
+        "One with the River"
+      ],
+      "catch": "Reserves 30 Spirit; does very little on pure Armour builds.",
+      "skip": [],
+      "switch_cost": "Requires Uncut Spirit Gem."
+    },
+    "Devastate": {
+      "name": "Devastate",
+      "kind": "support",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "+5 Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h",
+        "quarterstaff"
+      ],
+      "tags": [
+        "Support",
+        "Hit",
+        "Stun",
+        "Armour Break"
+      ],
+      "conversion": "",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace",
+        "warrior_shield"
+      ],
+      "goals": [
+        "armour_break",
+        "stun",
+        "fire_fissure",
+        "bossing"
+      ],
+      "basic": false,
+      "verdict": "Best one-socket Armour Break enabler for stun builds — Heavy Stun automatically Fully Breaks Armour.",
+      "role": "Support gem (Category: Devastate, 120% mana cost). Fully Breaks Armour whenever the supported skill inflicts Heavy Stun.",
+      "supports_by_stage": {},
+      "combos": [
+        "Volcanic Fissure",
+        "Forge Hammer",
+        "Boneshatter",
+        "Rolling Slam"
+      ],
+      "passives": [
+        "The Molten One's Gift",
+        "Skullcrusher",
+        "Crushing Impacts",
+        "Pile On"
+      ],
+      "catch": "Only breaks armour on Heavy Stun — if a boss takes long to stun, keep Armour Breaker as backup. Costs +5 Str.",
+      "skip": [],
+      "switch_cost": "Support gems can be moved freely between skills without losing sockets.",
+      "compatible_skills": [
+        "Volcanic Fissure",
+        "Forge Hammer",
+        "Boneshatter",
+        "Rolling Slam",
+        "Earthquake",
+        "Sunder"
+      ]
+    },
+    "Armour Demolisher I": {
+      "name": "Armour Demolisher I",
+      "kind": "support",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "+5 Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "tags": [
+        "Support",
+        "Armour Break"
+      ],
+      "conversion": "",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace",
+        "warrior_shield"
+      ],
+      "goals": [
+        "armour_break",
+        "bossing"
+      ],
+      "basic": false,
+      "verdict": "Put this directly in Armour Breaker — makes it strip Armour 50% faster.",
+      "role": "Support gem that grants 50% more Armour Break on skills that already break armour.",
+      "supports_by_stage": {},
+      "combos": [
+        "Armour Breaker"
+      ],
+      "passives": [
+        "The Molten One's Gift",
+        "Pile On"
+      ],
+      "catch": "Does NOT grant Armour Break by itself! Wasted in Sunder or Volcanic Fissure.",
+      "skip": [],
+      "switch_cost": "Support gems can be moved freely between skills.",
+      "compatible_skills": [
+        "Armour Breaker"
+      ]
+    },
+    "Brutality I": {
+      "name": "Brutality I",
+      "kind": "support",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "+5 Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h",
+        "bow",
+        "quarterstaff"
+      ],
+      "tags": [
+        "Support",
+        "Physical"
+      ],
+      "conversion": "",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace"
+      ],
+      "goals": [
+        "max_dps"
+      ],
+      "basic": false,
+      "verdict": "Great on pure Physical Sunder — a trap on Fire, Cold, or Lightning skills.",
+      "role": "Boosts Physical damage significantly, but prevents the supported skill from dealing any Elemental or Chaos damage.",
+      "supports_by_stage": {},
+      "combos": [
+        "Sunder",
+        "Rolling Slam",
+        "Boneshatter",
+        "Hammer of the Gods"
+      ],
+      "passives": [
+        "Skullcrusher",
+        "Crushing Impacts"
+      ],
+      "catch": "WARNING: Kills all Fire/Cold/Lightning/Chaos damage! Never socket in Volcanic Fissure, Forge Hammer, Lightning Arrow, or Ice Strike.",
+      "skip": [],
+      "switch_cost": "Support gems can be moved freely between skills.",
+      "compatible_skills": [
+        "Sunder",
+        "Rolling Slam",
+        "Boneshatter",
+        "Earthquake",
+        "Hammer of the Gods"
+      ]
+    },
+    "Fist of War I": {
+      "name": "Fist of War I",
+      "kind": "support",
+      "tier": 2,
+      "req_level": 14,
+      "req_attr": "+5 Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "tags": [
+        "Support",
+        "Slam",
+        "AoE"
+      ],
+      "conversion": "",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace"
+      ],
+      "goals": [
+        "fire_fissure",
+        "max_dps",
+        "stun",
+        "bossing"
+      ],
+      "basic": false,
+      "verdict": "Core Slam multiplier — huge area and damage boost on your hardest-hitting Slam.",
+      "role": "Periodically Ancestrally Boosts a Slam you use yourself for much larger AoE and damage.",
+      "supports_by_stage": {},
+      "combos": [
+        "Volcanic Fissure",
+        "Sunder",
+        "Forge Hammer",
+        "Hammer of the Gods"
+      ],
+      "passives": [
+        "Split the Earth",
+        "Earthbreaker",
+        "Devastation"
+      ],
+      "catch": "Slams only — does NOT work with Strikes like Boneshatter or Armour Breaker.",
+      "skip": [],
+      "switch_cost": "Support gems can be moved freely between skills.",
+      "compatible_skills": [
+        "Volcanic Fissure",
+        "Sunder",
+        "Forge Hammer",
+        "Rolling Slam",
+        "Earthquake",
+        "Hammer of the Gods"
+      ]
+    },
+    "Overpower": {
+      "name": "Overpower",
+      "kind": "support",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "+5 Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h",
+        "quarterstaff"
+      ],
+      "tags": [
+        "Support",
+        "Stun"
+      ],
+      "conversion": "",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace",
+        "warrior_shield"
+      ],
+      "goals": [
+        "stun",
+        "bossing"
+      ],
+      "basic": false,
+      "verdict": "Strong early stun engine — drop it later if rares already Heavy Stun in one or two hits.",
+      "role": "Grants 50% more Stun Buildup on supported hitting skills.",
+      "supports_by_stage": {},
+      "combos": [
+        "Rolling Slam",
+        "Earthquake",
+        "Tempest Bell"
+      ],
+      "passives": [
+        "Skullcrusher",
+        "Crushing Impacts",
+        "Breaking Blows"
+      ],
+      "catch": "Adds zero raw damage. Once your mace hits hard enough to stun reliably, swap for a damage support.",
+      "skip": [],
+      "switch_cost": "Support gems can be moved freely between skills.",
+      "compatible_skills": [
+        "Rolling Slam",
+        "Earthquake",
+        "Volcanic Fissure",
+        "Tempest Bell",
+        "Seismic Cry"
+      ]
+    },
+    "Heavy Swing": {
+      "name": "Heavy Swing",
+      "kind": "support",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "+5 Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h",
+        "quarterstaff"
+      ],
+      "tags": [
+        "Support",
+        "Melee",
+        "Physical"
+      ],
+      "conversion": "",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace"
+      ],
+      "goals": [
+        "max_dps",
+        "bossing",
+        "stun"
+      ],
+      "basic": false,
+      "verdict": "Big raw melee Physical multiplier — best on slow nuke slams where the speed penalty hurts less.",
+      "role": "Grants 35% more Melee Physical Damage at the cost of 10% less Attack Speed.",
+      "supports_by_stage": {},
+      "combos": [
+        "Sunder",
+        "Hammer of the Gods",
+        "Boneshatter",
+        "Tempest Bell"
+      ],
+      "passives": [
+        "Skullcrusher",
+        "Split the Earth"
+      ],
+      "catch": "10% less Attack Speed makes already-slow skills like Rolling Slam feel sluggish.",
+      "skip": [],
+      "switch_cost": "Support gems can be moved freely between skills.",
+      "compatible_skills": [
+        "Sunder",
+        "Hammer of the Gods",
+        "Boneshatter",
+        "Rolling Slam",
+        "Tempest Bell"
+      ]
+    },
+    "Martial Tempo": {
+      "name": "Martial Tempo",
+      "kind": "support",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "+5 Dex",
+      "weapons": [
+        "mace_2h",
+        "mace_1h",
+        "bow",
+        "quarterstaff"
+      ],
+      "tags": [
+        "Support",
+        "Attack",
+        "Speed"
+      ],
+      "conversion": "",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace",
+        "ranger_bow",
+        "monk_quarterstaff"
+      ],
+      "goals": [
+        "fast_clear",
+        "max_dps",
+        "stun",
+        "freeze",
+        "crit"
+      ],
+      "basic": false,
+      "verdict": "Universal comfort and DPS support — 25% more Attack Speed makes almost every attack feel better.",
+      "role": "Grants 25% more Attack Speed to any Attack skill.",
+      "supports_by_stage": {},
+      "combos": [
+        "Lightning Arrow",
+        "Ice Strike",
+        "Tempest Flurry",
+        "Volcanic Fissure",
+        "Armour Breaker"
+      ],
+      "passives": [
+        "Whirling Assault",
+        "Quick Fingers"
+      ],
+      "catch": "Costs +5 Dexterity — watch your Dex requirement on pure-Strength Warrior gear.",
+      "skip": [],
+      "switch_cost": "Support gems can be moved freely between skills.",
+      "compatible_skills": [
+        "Volcanic Fissure",
+        "Rolling Slam",
+        "Boneshatter",
+        "Armour Breaker",
+        "Lightning Arrow",
+        "Ice Strike",
+        "Tempest Flurry",
+        "Glacial Cascade"
+      ]
+    },
+    "Fire Attunement": {
+      "name": "Fire Attunement",
+      "kind": "support",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "+5 Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h",
+        "bow"
+      ],
+      "tags": [
+        "Support",
+        "Fire"
+      ],
+      "conversion": "",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace"
+      ],
+      "goals": [
+        "fire_fissure",
+        "max_dps"
+      ],
+      "basic": false,
+      "verdict": "Clean Fire multiplier for Volcanic Fissure, Forge Hammer, and Herald of Ash.",
+      "role": "Boosts Fire damage on supported skills while reducing other elemental damage types.",
+      "supports_by_stage": {},
+      "combos": [
+        "Volcanic Fissure",
+        "Forge Hammer",
+        "Herald of Ash"
+      ],
+      "passives": [
+        "The Molten One's Gift",
+        "Overheating Blow"
+      ],
+      "catch": "Wasted on pure Physical skills like Sunder unless you have big Added Fire damage.",
+      "skip": [],
+      "switch_cost": "Support gems can be moved freely between skills.",
+      "compatible_skills": [
+        "Volcanic Fissure",
+        "Forge Hammer",
+        "Herald of Ash",
+        "Infernal Cry"
+      ]
+    },
+    "Primal Armament": {
+      "name": "Primal Armament",
+      "kind": "support",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "+5 Str",
+      "weapons": [
+        "mace_2h",
+        "mace_1h",
+        "bow",
+        "quarterstaff"
+      ],
+      "tags": [
+        "Support",
+        "Attack",
+        "Elemental"
+      ],
+      "conversion": "",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace",
+        "ranger_bow",
+        "monk_quarterstaff"
+      ],
+      "goals": [
+        "fire_fissure",
+        "max_dps",
+        "freeze",
+        "fast_clear"
+      ],
+      "basic": false,
+      "verdict": "Top-tier elemental weapon support — 25% more Weapon Elemental Damage with no downside.",
+      "role": "Straight multiplier for any elemental attack (Fire fissures, Lightning Arrow, Ice Strike).",
+      "supports_by_stage": {},
+      "combos": [
+        "Volcanic Fissure",
+        "Forge Hammer",
+        "Lightning Arrow",
+        "Ice Strike",
+        "Tempest Flurry"
+      ],
+      "passives": [
+        "The Molten One's Gift",
+        "Stormkeeper",
+        "Breath of Ice"
+      ],
+      "catch": "Does nothing for Physical or Chaos damage — skip on pure Physical Sunder or Poison bows.",
+      "skip": [],
+      "switch_cost": "Support gems can be moved freely between skills.",
+      "compatible_skills": [
+        "Volcanic Fissure",
+        "Forge Hammer",
+        "Lightning Arrow",
+        "Lightning Rod",
+        "Ice Strike",
+        "Tempest Flurry",
+        "Glacial Cascade"
+      ]
+    },
+    "Magnified Effect": {
+      "name": "Magnified Effect",
+      "kind": "support",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "+5 Int",
+      "weapons": [
+        "mace_2h",
+        "mace_1h",
+        "bow",
+        "quarterstaff"
+      ],
+      "tags": [
+        "Support",
+        "AoE"
+      ],
+      "conversion": "",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace",
+        "monk_quarterstaff"
+      ],
+      "goals": [
+        "fast_clear",
+        "fire_fissure",
+        "stun",
+        "freeze"
+      ],
+      "basic": false,
+      "verdict": "Huge quality-of-life clear upgrade — 40% more Area of Effect for slams, heralds, and warcries.",
+      "role": "Expands AoE radius on Slams, Boneshatter, Heralds, and Warcries.",
+      "supports_by_stage": {},
+      "combos": [
+        "Boneshatter",
+        "Volcanic Fissure",
+        "Herald of Ash",
+        "Herald of Ice",
+        "Seismic Cry"
+      ],
+      "passives": [
+        "Breaking Blows"
+      ],
+      "catch": "Costs +5 Intelligence — can disable itself on a pure-Strength Warrior if you swap an Int ring.",
+      "skip": [],
+      "switch_cost": "Support gems can be moved freely between skills.",
+      "compatible_skills": [
+        "Volcanic Fissure",
+        "Boneshatter",
+        "Earthquake",
+        "Herald of Ash",
+        "Herald of Ice",
+        "Seismic Cry",
+        "Gas Arrow"
+      ]
+    },
+    "Concentrated Effect": {
+      "name": "Concentrated Effect",
+      "kind": "support",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "+5 Int",
+      "weapons": [
+        "mace_2h",
+        "mace_1h",
+        "bow",
+        "quarterstaff"
+      ],
+      "tags": [
+        "Support",
+        "AoE"
+      ],
+      "conversion": "",
+      "spirit_cost": 0,
+      "archetypes": [
+        "warrior_2h_mace",
+        "ranger_bow",
+        "monk_quarterstaff"
+      ],
+      "goals": [
+        "bossing",
+        "max_dps"
+      ],
+      "basic": false,
+      "verdict": "Big boss-damage multiplier — 40% more Area Damage at the cost of smaller AoE.",
+      "role": "Bossing support for Hammer of the Gods, Sunder, Tempest Bell, and Lightning Rod.",
+      "supports_by_stage": {},
+      "combos": [
+        "Hammer of the Gods",
+        "Sunder",
+        "Tempest Bell",
+        "Lightning Rod"
+      ],
+      "passives": [],
+      "catch": "Shrinks AoE by 50% — feels bad on clearing skills, save it for boss nukes. Costs +5 Int.",
+      "skip": [],
+      "switch_cost": "Support gems can be moved freely between skills.",
+      "compatible_skills": [
+        "Hammer of the Gods",
+        "Sunder",
+        "Forge Hammer",
+        "Tempest Bell",
+        "Lightning Rod"
+      ]
+    },
+    "Scattershot": {
+      "name": "Scattershot",
+      "kind": "support",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "+5 Dex",
+      "weapons": [
+        "bow"
+      ],
+      "tags": [
+        "Support",
+        "Projectile"
+      ],
+      "conversion": "",
+      "spirit_cost": 0,
+      "archetypes": [
+        "ranger_bow"
+      ],
+      "goals": [
+        "fast_clear",
+        "poison",
+        "bossing"
+      ],
+      "basic": false,
+      "verdict": "Essential early projectile support — fires 2 extra projectiles for Lightning Rod and Gas Arrow.",
+      "role": "Adds +2 Projectiles at a damage/speed trade-off; huge for overlapping AoEs like Lightning Rod and Gas Arrow.",
+      "supports_by_stage": {},
+      "combos": [
+        "Lightning Rod",
+        "Gas Arrow",
+        "Lightning Arrow"
+      ],
+      "passives": [
+        "Quick Fingers",
+        "Master Fletching"
+      ],
+      "catch": "Reduces per-projectile damage — strongest on skills whose AoEs overlap (Lightning Rod, Gas Arrow).",
+      "skip": [],
+      "switch_cost": "Support gems can be moved freely between skills.",
+      "compatible_skills": [
+        "Lightning Arrow",
+        "Lightning Rod",
+        "Gas Arrow",
+        "Poisonburst Arrow"
+      ]
+    },
+    "Spark": {
+      "name": "Spark",
+      "kind": "skill",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "Int",
+      "weapons": [
+        "wand"
+      ],
+      "tags": [
+        "Spell",
+        "Projectile",
+        "Lightning",
+        "Duration"
+      ],
+      "conversion": "100% Lightning",
+      "spirit_cost": 0,
+      "archetypes": [
+        "sorceress_basic"
+      ],
+      "goals": [
+        "fast_clear",
+        "max_dps"
+      ],
+      "basic": true,
+      "verdict": "Basic guide: classic Sorceress Lightning starter — fires bouncing sparks through Flame Wall.",
+      "role": "Starter Spell for Sorceress; scales with Cast Speed, Projectile Speed, and Lightning damage.",
+      "supports_by_stage": {
+        "early": [
+          "Pierce",
+          "Arcane Tempo",
+          "Lightning Infusion"
+        ],
+        "mid": [
+          "Pierce",
+          "Arcane Tempo",
+          "Acceleration"
+        ],
+        "endgame": [
+          "Arcane Tempo",
+          "Acceleration",
+          "Controlled Destruction"
+        ]
+      },
+      "combos": [
+        "Flame Wall (adds Fire damage to every spark)",
+        "Orb of Storms"
+      ],
+      "passives": [
+        "Stormkeeper"
+      ],
+      "catch": "Basic entry — verify endgame Archmage/mana scaling in a full Sorceress guide.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Reshaping a gem with the Hooded One resets added Jeweller's Orb sockets."
+    },
+    "Skeletal Arsonist": {
+      "name": "Skeletal Arsonist",
+      "kind": "spirit",
+      "tier": 3,
+      "req_level": 6,
+      "req_attr": "Int",
+      "weapons": [
+        "sceptre"
+      ],
+      "tags": [
+        "Minion",
+        "Fire",
+        "Persistent"
+      ],
+      "conversion": "Fire Minion",
+      "spirit_cost": 39,
+      "archetypes": [
+        "witch_basic"
+      ],
+      "goals": [
+        "minions",
+        "fast_clear",
+        "bossing"
+      ],
+      "basic": true,
+      "verdict": "Basic guide: reliable Witch minion starter — throws Fire bombs and scales smoothly through campaign.",
+      "role": "Persistent Spirit Minion that deals AoE Fire damage.",
+      "supports_by_stage": {
+        "early": [
+          "Scattershot",
+          "Martial Tempo",
+          "Fire Attunement"
+        ],
+        "mid": [
+          "Scattershot",
+          "Martial Tempo",
+          "Feeding Frenzy"
+        ],
+        "endgame": [
+          "Scattershot",
+          "Martial Tempo",
+          "Feeding Frenzy"
+        ]
+      },
+      "combos": [
+        "Flame Wall",
+        "Raging Spirits"
+      ],
+      "passives": [
+        "Bringer of Order",
+        "Comradery",
+        "Holy Protector"
+      ],
+      "catch": "Basic entry — uses Spirit per skeleton. Watch Spirit budget on your Sceptre.",
+      "skip": [],
+      "switch_cost": "Reshaping a gem with the Hooded One resets added Jeweller's Orb sockets."
+    },
+    "Galvanic Shards": {
+      "name": "Galvanic Shards",
+      "kind": "skill",
+      "tier": 5,
+      "req_level": 14,
+      "req_attr": "Str/Dex",
+      "weapons": [
+        "crossbow"
+      ],
+      "tags": [
+        "Attack",
+        "Projectile",
+        "Lightning",
+        "AoE"
+      ],
+      "conversion": "Physical to Lightning",
+      "spirit_cost": 0,
+      "archetypes": [
+        "mercenary_basic"
+      ],
+      "goals": [
+        "fast_clear",
+        "max_dps"
+      ],
+      "basic": true,
+      "verdict": "Basic guide: smooth Mercenary Crossbow clearing ammo from level 14.",
+      "role": "Shotgun-style Lightning Crossbow ammo that chains through packs.",
+      "supports_by_stage": {
+        "early": [
+          "Martial Tempo",
+          "Lightning Infusion",
+          "Primal Armament"
+        ],
+        "mid": [
+          "Martial Tempo",
+          "Primal Armament",
+          "Lightning Infusion"
+        ],
+        "endgame": [
+          "Martial Tempo",
+          "Primal Armament",
+          "Lightning Infusion"
+        ]
+      },
+      "combos": [
+        "Shockburst Rounds (boss payoff)",
+        "Herald of Thunder"
+      ],
+      "passives": [
+        "Stormkeeper"
+      ],
+      "catch": "Basic entry — check a full Mercenary guide for reload-speed and grenade combos.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Reshaping a gem with the Hooded One resets added Jeweller's Orb sockets."
+    },
+    "Lightning Spear": {
+      "name": "Lightning Spear",
+      "kind": "skill",
+      "tier": 1,
+      "req_level": 1,
+      "req_attr": "Dex",
+      "weapons": [
+        "spear"
+      ],
+      "tags": [
+        "Attack",
+        "Projectile",
+        "Lightning"
+      ],
+      "conversion": "Physical to Lightning",
+      "spirit_cost": 0,
+      "archetypes": [
+        "huntress_basic"
+      ],
+      "goals": [
+        "fast_clear",
+        "max_dps"
+      ],
+      "basic": true,
+      "verdict": "Basic guide: fast Huntress Spear throw for clearing packs.",
+      "role": "Ranged Lightning Spear attack that splits into bolts on hit.",
+      "supports_by_stage": {
+        "early": [
+          "Martial Tempo",
+          "Lightning Infusion",
+          "Primal Armament"
+        ],
+        "mid": [
+          "Martial Tempo",
+          "Primal Armament",
+          "Lightning Infusion"
+        ],
+        "endgame": [
+          "Martial Tempo",
+          "Primal Armament",
+          "Lightning Infusion"
+        ]
+      },
+      "combos": [
+        "Herald of Thunder"
+      ],
+      "passives": [
+        "Stormkeeper"
+      ],
+      "catch": "Basic entry — verify Frenzy Charge interactions in a dedicated Huntress 1.0 guide.",
+      "skip": [
+        "Brutality I"
+      ],
+      "switch_cost": "Reshaping a gem with the Hooded One resets added Jeweller's Orb sockets."
+    }
+  },
+  "passives": {
+    "Hulking Form": {
+      "name": "Hulking Form",
+      "ascendancy": "Titan",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "max_dps",
+        "stun",
+        "tanky",
+        "fire_fissure",
+        "balanced"
+      ],
+      "stats": [
+        "50% increased effect of Small Passive Skills"
+      ],
+      "why": "50% stronger Small Passive Skills across your whole tree. Great value, but it does not itself give fire or fissure damage.",
+      "warning": "Common mix-up: Hulking Form boosts small passives, not fire/fissures directly. Pair it with strong small-node clusters."
+    },
+    "Crushing Impacts": {
+      "name": "Crushing Impacts",
+      "ascendancy": "Titan",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "stun",
+        "max_dps",
+        "fire_fissure",
+        "bossing"
+      ],
+      "stats": [
+        "25% more Damage against Heavy Stunned Enemies",
+        "Your Hits are Crushing Blows"
+      ],
+      "why": "25% more damage to Heavy Stunned enemies and every hit is a Crushing Blow. Multiplies with Skullcrusher for 1.50x (50% more) damage.",
+      "warning": ""
+    },
+    "Earthbreaker": {
+      "name": "Earthbreaker",
+      "ascendancy": "Titan",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "fire_fissure",
+        "max_dps",
+        "fast_clear"
+      ],
+      "stats": [
+        "35% Surpassing chance for Slam Skills you use yourself to cause an Aftershock"
+      ],
+      "why": "35% Surpassing chance for your own Slams to cause an Aftershock. Strong for both fissure and non-fissure slams.",
+      "warning": ""
+    },
+    "Mountain Splitter": {
+      "name": "Mountain Splitter",
+      "ascendancy": "Titan",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "max_dps",
+        "fast_clear"
+      ],
+      "stats": [
+        "Every Third Slam skill that doesn't create Fissures which you use yourself causes 3 additional Aftershocks ahead and to each side of the initial area"
+      ],
+      "why": "Every third non-fissure Slam creates 3 extra Aftershocks. Great for pure Sunder or Rolling Slam.",
+      "warning": "Warning: Mountain Splitter does NOT count fissure skills (Volcanic Fissure / Forge Hammer). Skip it if fissures are your main damage."
+    },
+    "Skullcrusher": {
+      "name": "Skullcrusher",
+      "ascendancy": "",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "stun",
+        "max_dps",
+        "fire_fissure",
+        "bossing"
+      ],
+      "stats": [
+        "20% more Damage against Heavy Stunned Enemies with Maces"
+      ],
+      "why": "20% more damage against Heavy Stunned enemies with Maces. Stacks multiplicatively with Titan's Crushing Impacts (1.20 x 1.25 = 1.50x).",
+      "warning": "Only active while the enemy is Heavy Stunned — make sure your slams actually fill the stun bar."
+    },
+    "The Molten One's Gift": {
+      "name": "The Molten One's Gift",
+      "ascendancy": "",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "armour_break",
+        "fire_fissure",
+        "max_dps",
+        "bossing"
+      ],
+      "stats": [
+        "+10% to Fire Resistance",
+        "15% increased effect of Fully Broken Armour",
+        "Fully Broken Armour you inflict also increases Fire Damage Taken from Hits"
+      ],
+      "why": "Makes Fully Broken Armour also increase Fire hit damage taken (~28.75% with its 15% effect bonus), plus +10% Fire Resistance.",
+      "warning": "Does nothing until you Fully Break Armour. Pair with Armour Breaker or Devastate."
+    },
+    "Split the Earth": {
+      "name": "Split the Earth",
+      "ascendancy": "",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "fire_fissure",
+        "stun",
+        "max_dps",
+        "fast_clear"
+      ],
+      "stats": [
+        "20% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock"
+      ],
+      "why": "20% Surpassing chance for your own Mace Slams to cause an Aftershock. Core multiplier for slam and fissure builds.",
+      "warning": ""
+    },
+    "Overheating Blow": {
+      "name": "Overheating Blow",
+      "ascendancy": "",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "fire_fissure",
+        "stun",
+        "max_dps",
+        "bossing"
+      ],
+      "stats": [
+        "Gain 25% of Physical Damage as Extra Fire Damage against Heavy Stunned Enemies"
+      ],
+      "why": "Gain 25% of Physical damage as extra Fire damage against Heavy Stunned enemies. About 7 points from Skullcrusher.",
+      "warning": ""
+    },
+    "Splitting Ground": {
+      "name": "Splitting Ground",
+      "ascendancy": "",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "fire_fissure",
+        "fast_clear",
+        "max_dps"
+      ],
+      "stats": [
+        "20% Surpassing Chance to create an additional Fissure",
+        "+10 to Strength"
+      ],
+      "why": "20% Surpassing chance to create an additional Fissure plus +10 Strength.",
+      "warning": ""
+    },
+    "Devastation": {
+      "name": "Devastation",
+      "ascendancy": "",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "fire_fissure",
+        "fast_clear",
+        "max_dps"
+      ],
+      "stats": [
+        "30% Surpassing Chance to create an additional Fissure"
+      ],
+      "why": "30% Surpassing chance to create an additional Fissure. Big clear and boss upgrade for Volcanic Fissure and Forge Hammer.",
+      "warning": ""
+    },
+    "Cataclysm": {
+      "name": "Cataclysm",
+      "ascendancy": "",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "fire_fissure",
+        "bossing"
+      ],
+      "stats": [
+        "Your Molten Fissures Aftershock every 4 seconds"
+      ],
+      "why": "Your Molten Fissures automatically Aftershock every 4 seconds without needing a manual trigger.",
+      "warning": ""
+    },
+    "Kaom's Roar": {
+      "name": "Kaom's Roar",
+      "ascendancy": "",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "fire_fissure",
+        "bossing",
+        "max_dps"
+      ],
+      "stats": [
+        "Your Warcries cause your Molten Fissures to Aftershock"
+      ],
+      "why": "Warcries (like Seismic Cry or Infernal Cry) trigger your Molten Fissures to Aftershock.",
+      "warning": ""
+    },
+    "Breaking Blows": {
+      "name": "Breaking Blows",
+      "ascendancy": "",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "stun",
+        "fast_clear"
+      ],
+      "stats": [
+        "30% increased Stun Buildup",
+        "12% increased Area of Effect if you have Stunned an Enemy Recently"
+      ],
+      "why": "30% increased Stun Buildup and 12% increased Area of Effect after stunning recently. Stop stacking stun if rares already stun quickly.",
+      "warning": ""
+    },
+    "Guided Hand": {
+      "name": "Guided Hand",
+      "ascendancy": "",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "stun",
+        "bossing",
+        "max_dps"
+      ],
+      "stats": [
+        "The next Attack you use within 4 seconds after Heavy Stunning a Rare or Unique Enemy is Ancestrally Boosted",
+        "Ancestrally Boosted Attacks deal 30% increased Damage"
+      ],
+      "why": "Your next Attack after Heavy Stunning a Rare or Unique is Ancestrally Boosted — huge burst window.",
+      "warning": ""
+    },
+    "Pile On": {
+      "name": "Pile On",
+      "ascendancy": "",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "armour_break",
+        "bossing"
+      ],
+      "stats": [
+        "30% increased effect of Fully Broken Armour"
+      ],
+      "why": "30% increased effect of Fully Broken Armour. Only take once you reliably Fully Break Armour.",
+      "warning": "Skip until Armour Breaker or Devastate is consistently giving you Fully Broken Armour."
+    },
+    "Imploding Impacts": {
+      "name": "Imploding Impacts",
+      "ascendancy": "",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "armour_break",
+        "fire_fissure",
+        "max_dps"
+      ],
+      "stats": [
+        "Fully Broken Armour you inflict increases all Damage Taken from Hits instead",
+        "You can Break Enemy Armour to below 0"
+      ],
+      "why": "Fully Broken Armour increases all hit damage taken and can break Armour below 0.",
+      "warning": ""
+    },
+    "Unbreakable": {
+      "name": "Unbreakable",
+      "ascendancy": "",
+      "weapons": [
+        "mace_2h",
+        "mace_1h"
+      ],
+      "goals": [
+        "tanky",
+        "balanced"
+      ],
+      "stats": [
+        "15% increased Armour",
+        "50% reduced Armour Break taken",
+        "10% reduced Slowing Potency of Debuffs on You"
+      ],
+      "why": "15% increased Armour, 50% reduced Armour Break taken, and weaker slows on you. Solid defensive anchor.",
+      "warning": ""
+    },
+    "Fortified Aegis": {
+      "name": "Fortified Aegis",
+      "ascendancy": "",
+      "weapons": [
+        "mace_1h"
+      ],
+      "goals": [
+        "tanky",
+        "thorns"
+      ],
+      "stats": [
+        "100% increased Armour, Evasion and Energy Shield from Equipped Shield"
+      ],
+      "why": "100% increased Armour, Evasion and Energy Shield from your equipped Shield.",
+      "warning": "Requires a Shield — does nothing with a Two-Handed Mace."
+    },
+    "Ancient Aegis": {
+      "name": "Ancient Aegis",
+      "ascendancy": "",
+      "weapons": [
+        "mace_2h",
+        "mace_1h",
+        "quarterstaff"
+      ],
+      "goals": [
+        "tanky",
+        "balanced"
+      ],
+      "stats": [
+        "60% increased Armour from Equipped Body Armour",
+        "60% increased Energy Shield from Equipped Body Armour"
+      ],
+      "why": "60% increased Armour and Energy Shield from your equipped Body Armour.",
+      "warning": ""
+    },
+    "Revenge": {
+      "name": "Revenge",
+      "ascendancy": "",
+      "weapons": [
+        "mace_1h"
+      ],
+      "goals": [
+        "thorns",
+        "tanky"
+      ],
+      "stats": [
+        "Gain Physical Thorns damage equal to 10% of Item Armour on Equipped Body Armour"
+      ],
+      "why": "Gain Physical Thorns equal to 10% of Item Armour on your Body Armour. Core Thorns scaler.",
+      "warning": "Needs a high-Armour Body Armour and enemies hitting you — don't waste points on slam damage."
+    },
+    "Retaliation": {
+      "name": "Retaliation",
+      "ascendancy": "",
+      "weapons": [
+        "mace_1h"
+      ],
+      "goals": [
+        "thorns",
+        "tanky"
+      ],
+      "stats": [
+        "75% increased Thorns damage if you've Blocked Recently"
+      ],
+      "why": "75% increased Thorns damage after Blocking recently. Requires a Shield.",
+      "warning": "A Two-Handed Mace removes your Shield and breaks this node."
+    },
+    "Spiked Plates": {
+      "name": "Spiked Plates",
+      "ascendancy": "",
+      "weapons": [
+        "mace_1h"
+      ],
+      "goals": [
+        "thorns"
+      ],
+      "stats": [
+        "Body Armour grants 100% increased Thorns damage"
+      ],
+      "why": "Body Armour grants 100% increased Thorns damage.",
+      "warning": ""
+    },
+    "Vengeance": {
+      "name": "Vengeance",
+      "ascendancy": "",
+      "weapons": [
+        "mace_1h"
+      ],
+      "goals": [
+        "thorns",
+        "tanky"
+      ],
+      "stats": [
+        "10% of Thorns Damage Leeched as Life"
+      ],
+      "why": "10% of Thorns damage leeched as Life for steady sustain while taking hits.",
+      "warning": ""
+    },
+    "Spiked Armour": {
+      "name": "Spiked Armour",
+      "ascendancy": "",
+      "weapons": [
+        "mace_1h"
+      ],
+      "goals": [
+        "thorns",
+        "bossing"
+      ],
+      "stats": [
+        "Thorns Damage has 50% chance to ignore Enemy Armour"
+      ],
+      "why": "Thorns damage has 50% chance to ignore enemy Armour.",
+      "warning": ""
+    },
+    "Her Final Bite": {
+      "name": "Her Final Bite",
+      "ascendancy": "",
+      "weapons": [
+        "bow"
+      ],
+      "goals": [
+        "max_dps",
+        "fast_clear",
+        "bossing"
+      ],
+      "stats": [
+        "20% increased Physical Damage with Bows",
+        "Bow Attacks have Culling Strike"
+      ],
+      "why": "20% increased Physical Damage with Bows and Bow Attacks have Culling Strike.",
+      "warning": ""
+    },
+    "Master Fletching": {
+      "name": "Master Fletching",
+      "ascendancy": "",
+      "weapons": [
+        "bow"
+      ],
+      "goals": [
+        "max_dps",
+        "fast_clear",
+        "crit",
+        "poison"
+      ],
+      "stats": [
+        "20% increased bonuses gained from Equipped Quiver"
+      ],
+      "why": "20% increased bonuses from your Equipped Quiver. Scales almost every bow build.",
+      "warning": ""
+    },
+    "Quick Fingers": {
+      "name": "Quick Fingers",
+      "ascendancy": "",
+      "weapons": [
+        "bow"
+      ],
+      "goals": [
+        "fast_clear",
+        "max_dps"
+      ],
+      "stats": [
+        "Bow Attacks have +24% Surpassing chance to fire an additional Projectile"
+      ],
+      "why": "+24% Surpassing chance for Bow Attacks to fire an additional Projectile.",
+      "warning": ""
+    },
+    "Stormkeeper": {
+      "name": "Stormkeeper",
+      "ascendancy": "",
+      "weapons": [
+        "bow",
+        "quarterstaff",
+        "wand"
+      ],
+      "goals": [
+        "max_dps",
+        "fast_clear"
+      ],
+      "stats": [
+        "20% increased Lightning Damage",
+        "30% reduced effect of Shock on you",
+        "15% increased Magnitude of Shock you inflict"
+      ],
+      "why": "20% increased Lightning Damage and 15% increased Shock Magnitude.",
+      "warning": ""
+    },
+    "First Sting": {
+      "name": "First Sting",
+      "ascendancy": "",
+      "weapons": [
+        "bow"
+      ],
+      "goals": [
+        "poison",
+        "fast_clear"
+      ],
+      "stats": [
+        "50% chance to Poison on Hit against Enemies that are not Poisoned",
+        "30% increased Magnitude of Poison you inflict on targets that are not Poisoned"
+      ],
+      "why": "50% chance to Poison unpoisoned enemies with 30% stronger Poison magnitude.",
+      "warning": ""
+    },
+    "Crippling Toxins": {
+      "name": "Crippling Toxins",
+      "ascendancy": "",
+      "weapons": [
+        "bow"
+      ],
+      "goals": [
+        "poison",
+        "bossing"
+      ],
+      "stats": [
+        "25% chance for Attacks to Maim on Hit against Poisoned Enemies",
+        "25% increased Magnitude of Poison you inflict"
+      ],
+      "why": "25% increased Poison Magnitude and Maim on Hit against Poisoned enemies.",
+      "warning": ""
+    },
+    "Stacking Toxins": {
+      "name": "Stacking Toxins",
+      "ascendancy": "",
+      "weapons": [
+        "bow"
+      ],
+      "goals": [
+        "poison",
+        "bossing"
+      ],
+      "stats": [
+        "Targets can be affected by +1 of your Poisons at the same time",
+        "20% reduced Magnitude of Poison you inflict"
+      ],
+      "why": "+1 maximum Poison stack on enemies. Huge boss DPS once you attack fast enough.",
+      "warning": "20% reduced individual Poison magnitude — best with fast-hitting skills like Gas Arrow."
+    },
+    "Whirling Assault": {
+      "name": "Whirling Assault",
+      "ascendancy": "",
+      "weapons": [
+        "quarterstaff"
+      ],
+      "goals": [
+        "fast_clear",
+        "crit",
+        "max_dps"
+      ],
+      "stats": [
+        "8% increased Attack Speed with Quarterstaves",
+        "Knocks Back Enemies if you get a Critical Hit with a Quarterstaff"
+      ],
+      "why": "8% increased Attack Speed with Quarterstaves and Knockback on Critical Hits.",
+      "warning": ""
+    },
+    "Martial Artistry": {
+      "name": "Martial Artistry",
+      "ascendancy": "",
+      "weapons": [
+        "quarterstaff"
+      ],
+      "goals": [
+        "crit",
+        "max_dps",
+        "bossing"
+      ],
+      "stats": [
+        "25% increased Accuracy Rating with Quarterstaves",
+        "30% increased Critical Damage Bonus with Quarterstaves",
+        "+25 to Dexterity"
+      ],
+      "why": "25% increased Accuracy, 30% increased Critical Damage Bonus with Quarterstaves, and +25 Dexterity.",
+      "warning": ""
+    },
+    "One with the River": {
+      "name": "One with the River",
+      "ascendancy": "",
+      "weapons": [
+        "quarterstaff"
+      ],
+      "goals": [
+        "freeze",
+        "tanky",
+        "balanced"
+      ],
+      "stats": [
+        "30% increased Magnitude of Daze",
+        "30% increased Armour, Evasion and Energy Shield while wielding a Quarterstaff",
+        "30% increased Freeze Buildup with Quarterstaves",
+        "30% increased Stun Buildup with Quarterstaves"
+      ],
+      "why": "30% increased Armour/Evasion/ES and 30% increased Freeze Buildup while wielding a Quarterstaff.",
+      "warning": ""
+    },
+    "Perpetual Freeze": {
+      "name": "Perpetual Freeze",
+      "ascendancy": "",
+      "weapons": [
+        "quarterstaff",
+        "wand"
+      ],
+      "goals": [
+        "freeze",
+        "tanky"
+      ],
+      "stats": [
+        "20% increased Freeze Buildup",
+        "15% increased Chill and Freeze Duration on Enemies",
+        "15% increased Magnitude of Chill you inflict"
+      ],
+      "why": "20% increased Freeze Buildup and 15% longer Chill and Freeze duration.",
+      "warning": ""
+    },
+    "Breath of Ice": {
+      "name": "Breath of Ice",
+      "ascendancy": "",
+      "weapons": [
+        "quarterstaff",
+        "wand"
+      ],
+      "goals": [
+        "freeze",
+        "max_dps",
+        "bossing"
+      ],
+      "stats": [
+        "15% increased Cold Damage",
+        "Damage Penetrates 15% Cold Resistance",
+        "+10 to Intelligence"
+      ],
+      "why": "15% increased Cold Damage, 15% Cold Penetration, and +10 Intelligence.",
+      "warning": ""
+    },
+    "Overwhelming Strike": {
+      "name": "Overwhelming Strike",
+      "ascendancy": "",
+      "weapons": [
+        "quarterstaff",
+        "bow",
+        "mace_2h"
+      ],
+      "goals": [
+        "crit",
+        "stun",
+        "max_dps"
+      ],
+      "stats": [
+        "25% increased Critical Damage Bonus for Attack Damage",
+        "30% more Stun Buildup with Critical Hits"
+      ],
+      "why": "25% increased Attack Critical Damage Bonus and 30% more Stun Buildup on Crits.",
+      "warning": ""
+    },
+    "Bringer of Order": {
+      "name": "Bringer of Order",
+      "ascendancy": "",
+      "weapons": [
+        "sceptre",
+        "wand"
+      ],
+      "goals": [
+        "minions",
+        "max_dps"
+      ],
+      "stats": [
+        "20% increased Damage",
+        "Minions deal 20% increased Damage"
+      ],
+      "why": "20% increased Damage and Minions deal 20% increased Damage.",
+      "warning": ""
+    },
+    "Comradery": {
+      "name": "Comradery",
+      "ascendancy": "",
+      "weapons": [
+        "sceptre",
+        "wand"
+      ],
+      "goals": [
+        "minions",
+        "bossing"
+      ],
+      "stats": [
+        "30% increased Damage",
+        "Minions deal 30% increased Damage"
+      ],
+      "why": "30% increased Damage and Minions deal 30% increased Damage.",
+      "warning": ""
+    },
+    "Holy Protector": {
+      "name": "Holy Protector",
+      "ascendancy": "",
+      "weapons": [
+        "sceptre",
+        "wand"
+      ],
+      "goals": [
+        "minions",
+        "tanky"
+      ],
+      "stats": [
+        "Minions have 25% increased maximum Life",
+        "10% increased Block chance"
+      ],
+      "why": "Minions have 25% increased maximum Life and +10% Block chance.",
+      "warning": ""
+    }
+  },
+  "comparisons": [
+    {
+      "id": "armour_break_vs_stun",
+      "title": "Armour Break vs Stun Buildup",
+      "archetypes": [
+        "warrior_2h_mace",
+        "warrior_shield"
+      ],
+      "default_verdict": "Don't choose between them — build Stun as your engine, and get Armour Break from Armour Breaker or Devastate on top.",
+      "titan_verdict": "Stun is the engine. Keep Skullcrusher + Crushing Impacts (1.50x damage during Heavy Stun), and get Fully Broken Armour on top via Armour Breaker or Devastate so The Molten One's Gift boosts both Physical and Fire hits.",
+      "points": [
+        "Heavy Stun happens naturally from melee physical slams and enables Skullcrusher (1.20x) x Crushing Impacts (1.25x) = 1.50x damage.",
+        "Armour Break must come from a specific source: Armour Breaker (level 6, works before stun) or Devastate support (Fully Breaks Armour on Heavy Stun).",
+        "Without The Molten One's Gift, Armour Break only boosts Physical hits. With it, Fully Broken Armour also increases Fire hit damage taken (~28.75%).",
+        "Patch 1.0 removed the old Armour Break support gems — don't follow pre-1.0 guides that rely on them."
+      ],
+      "changes_if": "Already Heavy Stunning rares in 1–2 hits? Stop taking extra stun buildup nodes and invest in damage or defences instead."
+    },
+    {
+      "id": "fire_vs_split",
+      "title": "Full Fire vs Split Physical / Fire",
+      "archetypes": [
+        "warrior_2h_mace"
+      ],
+      "default_verdict": "Lean towards Fire on Volcanic Fissure / Forge Hammer, but don't force 100% conversion.",
+      "titan_verdict": "Lean Fire without full conversion. Scale both halves with Melee, Attack, Area, and Fissure bonuses — your mace's Physical damage is the base for both.",
+      "points": [
+        "Volcanic Fissure converts 80% of Physical to Fire, so a high-Physical mace upgrades BOTH your Physical and Fire damage.",
+        "Generic Melee, Attack, Area, Aftershock, and Fissure passives (Split the Earth, Devastation) scale 100% of your damage without penalising either half.",
+        "Skip Brutality I on fissure skills — it deletes the 80% Fire half.",
+        "With The Molten One's Gift, Fully Broken Armour boosts both Physical and Fire hits."
+      ],
+      "changes_if": "If your main skill is pure-Physical Sunder, flip this: scale Physical and generic melee/slam damage, and treat Fire as a minor bonus."
+    },
+    {
+      "id": "sunder_vs_fissure",
+      "title": "Sunder vs Volcanic Fissure / Forge Hammer",
+      "archetypes": [
+        "warrior_2h_mace"
+      ],
+      "default_verdict": "Volcanic Fissure + Forge Hammer excel at Fire fissure chains; Sunder is the king of pure-Physical line clearing.",
+      "titan_verdict": "You can run both together: Volcanic Fissure lays Molten Fissures and Sunder (a different Slam) detonates them. Just remember: Sunder cannot break armour itself, and Mountain Splitter does NOT count fissure skills.",
+      "points": [
+        "Volcanic Fissure unlocks at level 22; Sunder and Forge Hammer unlock at level 31.",
+        "Sunder cannot break armour itself — pair it with Armour Breaker or Devastate.",
+        "Mountain Splitter only counts slams that do NOT create fissures — take it for pure Sunder, skip it for Volcanic Fissure / Forge Hammer.",
+        "Molten Fissure aftershocks deal 40% less damage in 1.0.1 (buffed from 70% less at 1.0 launch)."
+      ],
+      "changes_if": "Prefer a one-button slam without managing fissures? Go pure Physical Sunder + Armour Breaker + Mountain Splitter."
+    },
+    {
+      "id": "two_hand_vs_shield",
+      "title": "Two-Handed Mace vs One-Handed Mace & Shield",
+      "archetypes": [
+        "warrior_2h_mace",
+        "warrior_shield"
+      ],
+      "default_verdict": "Two-Handed Mace wins for raw Slam/Stun/Fissure damage; 1H + Shield wins for Block tankiness and Thorns.",
+      "titan_verdict": "Your Titan slam/fissure setup wants a Two-Handed Mace for big base Physical damage and faster Heavy Stuns. Only switch to 1H + Shield if you are committing to Block or Thorns.",
+      "points": [
+        "Two-Handed Maces have much higher base damage per hit, which drives Heavy Stun buildup and fissure damage.",
+        "One-Handed Mace + Shield enables Block, Fortified Aegis, and Thorns (Revenge + Retaliation).",
+        "A Two-Handed Mace removes your Shield and breaks Shield/Thorns notables like Retaliation."
+      ],
+      "changes_if": "Dying too often in maps or wanting a Thorns build? Swap to 1H + Shield and respec slam nodes into Block/Thorns."
+    },
+    {
+      "id": "lightning_vs_poison_bow",
+      "title": "Lightning Bow vs Poison Bow",
+      "archetypes": [
+        "ranger_bow"
+      ],
+      "default_verdict": "Lightning Arrow + Lightning Rod is smoother from level 1; Poison (Gas Arrow) ramps hard from level 22.",
+      "titan_verdict": "Lightning Arrow + Lightning Rod is smoother from level 1; Poison (Gas Arrow) ramps hard from level 22.",
+      "points": [
+        "Lightning Arrow works straight out of level 1 with instant screen clear and simple scaling.",
+        "Poison Bow really turns on at level 22 with Gas Arrow + Toxic Growth + Stacking Toxins.",
+        "Don't mix Ignite into a Poison Gas Arrow build — Ignite explodes the cloud and stops poison ticks."
+      ],
+      "changes_if": "Want instant hit feedback and easy campaign speed? Stay Lightning. Prefer boss DoT uptime while dodging? Branch Poison at level 22."
+    },
+    {
+      "id": "cold_vs_lightning_monk",
+      "title": "Cold Monk (Ice Strike) vs Lightning Monk (Tempest Flurry)",
+      "archetypes": [
+        "monk_quarterstaff"
+      ],
+      "default_verdict": "Cold (Ice Strike + Herald of Ice) is safer thanks to Freeze; Lightning (Tempest Flurry) attacks faster for Bell spam.",
+      "titan_verdict": "Cold (Ice Strike + Herald of Ice) is safer thanks to Freeze; Lightning (Tempest Flurry) attacks faster for Bell spam.",
+      "points": [
+        "Ice Strike (level 14) freezes rares and bosses, making melee survival dramatically easier.",
+        "Tempest Flurry (level 14) ramps attack speed and shocks bosses for huge Tempest Bell burst.",
+        "Both use Tempest Bell (level 6) as their main single-target multiplier."
+      ],
+      "changes_if": "If you already have strong Evasion/ES gear and want maximum speed, Tempest Flurry pulls ahead."
+    }
+  ],
+  "roadmaps": [
+    {
+      "id": "warrior_2h_mace",
+      "title": "Warrior — Two-Handed Mace (Titan / Slam / Fissure)",
+      "class": "Warrior",
+      "weapon": "mace_2h",
+      "basic": false,
+      "stages": [
+        {
+          "stage": "Levels 1–21 (Starter)",
+          "skills": "Rolling Slam + Boneshatter, plus Armour Breaker at level 6 (and Earthquake if you want jagged ground).",
+          "swap_when": "At level 22 (Uncut Skill Gem level 7), unlock Volcanic Fissure if leaning Fire.",
+          "ready_first": "Keep a high-Physical 2H Mace from vendors/drops. Put Armour Demolisher I in Armour Breaker and Herald of Ash (30 Spirit) at level 10."
+        },
+        {
+          "stage": "Levels 22–30 (Fissure Midgame)",
+          "skills": "Volcanic Fissure + Rolling Slam (different Slam triggers Molten Fissures) + Armour Breaker.",
+          "swap_when": "At level 31 (Uncut Skill Gem level 9), choose Sunder (Physical/hybrid) or Forge Hammer (Fire fissures).",
+          "ready_first": "Don't spend a Greater Jeweller's Orb yet if switching at 31 — reshaping a gem with the Hooded One resets added sockets."
+        },
+        {
+          "stage": "Levels 31+ & Endgame (Titan Target)",
+          "skills": "Volcanic Fissure + Forge Hammer (or Sunder) + Seismic Cry (level 41) + Hammer of the Gods (level 52) + Devastate or Armour Breaker.",
+          "swap_when": "Endgame target: commit Jeweller's Orbs once your main Slam is chosen.",
+          "ready_first": "Take Skullcrusher + Crushing Impacts (1.50x on Heavy Stun), Split the Earth, The Molten One's Gift, and Devastation. Skip Mountain Splitter on fissure builds."
+        }
+      ],
+      "guides": [
+        {
+          "name": "Maxroll PoE 2 Warrior Build Guides (1.0)",
+          "url": "https://maxroll.gg/poe2/build-guides"
+        },
+        {
+          "name": "Mobalytics PoE 2 Warrior / Titan Builds",
+          "url": "https://mobalytics.gg/poe-2/builds"
+        }
+      ]
+    },
+    {
+      "id": "warrior_shield",
+      "title": "Warrior — One-Handed Mace & Shield (Tank / Thorns)",
+      "class": "Warrior",
+      "weapon": "mace_1h",
+      "basic": false,
+      "stages": [
+        {
+          "stage": "Levels 1–21 (Starter)",
+          "skills": "Rolling Slam + Boneshatter + Armour Breaker (level 6) with a high-Block Shield.",
+          "swap_when": "Transition into Thorns once you reach Revenge and Retaliation on the tree and have high-Armour Body Armour.",
+          "ready_first": "Prioritise Shield Block chance, Body Armour with flat Armour + Thorns, and Scavenged Plating (level 10 Spirit gem)."
+        },
+        {
+          "stage": "Levels 22+ & Endgame",
+          "skills": "Armour Breaker + Seismic Cry (level 41) + Shield skills + Scavenged Plating.",
+          "swap_when": "Keep your Shield equipped — switching to a 2H Mace breaks Retaliation and Fortified Aegis.",
+          "ready_first": "Revenge, Retaliation, Spiked Plates, Vengeance, Fortified Aegis, Unbreakable."
+        }
+      ],
+      "guides": [
+        {
+          "name": "Maxroll PoE 2 Warrior Build Guides (1.0)",
+          "url": "https://maxroll.gg/poe2/build-guides"
+        },
+        {
+          "name": "Mobalytics PoE 2 Builds",
+          "url": "https://mobalytics.gg/poe-2/builds"
+        }
+      ]
+    },
+    {
+      "id": "ranger_bow",
+      "title": "Ranger — Bow (Lightning or Poison)",
+      "class": "Ranger",
+      "weapon": "bow",
+      "basic": false,
+      "stages": [
+        {
+          "stage": "Levels 1–21 (Starter)",
+          "skills": "Lightning Arrow + Lightning Rod from level 1; add Herald of Thunder + Wind Dancer at level 10.",
+          "swap_when": "Stay Lightning all the way, OR branch to Poison at level 22 when Gas Arrow unlocks.",
+          "ready_first": "Upgrade your Bow and Quiver frequently — Master Fletching scales Quiver stats hard."
+        },
+        {
+          "stage": "Levels 22+ (Branch: Lightning or Poison)",
+          "skills": "Lightning: Lightning Arrow + Lightning Rod + Barrage. Poison: Gas Arrow + Toxic Growth + Poisonburst Arrow.",
+          "swap_when": "Commit Jeweller's Orbs once you pick Lightning vs Poison (reshaping resets sockets).",
+          "ready_first": "Lightning: Stormkeeper, Quick Fingers. Poison: First Sting, Crippling Toxins, Stacking Toxins (avoid Ignite)."
+        }
+      ],
+      "guides": [
+        {
+          "name": "Maxroll PoE 2 Ranger Build Guides (1.0)",
+          "url": "https://maxroll.gg/poe2/build-guides"
+        },
+        {
+          "name": "Mobalytics PoE 2 Ranger Builds",
+          "url": "https://mobalytics.gg/poe-2/builds"
+        }
+      ]
+    },
+    {
+      "id": "monk_quarterstaff",
+      "title": "Monk — Quarterstaff (Cold or Lightning)",
+      "class": "Monk",
+      "weapon": "quarterstaff",
+      "basic": false,
+      "stages": [
+        {
+          "stage": "Levels 1–13 (Starter)",
+          "skills": "Glacial Cascade from level 1; add Tempest Bell at level 6 and Herald of Ice (or Wind Dancer) at level 10.",
+          "swap_when": "At level 14 (Uncut Skill Gem level 5), swap main attack to Ice Strike (Cold) or Tempest Flurry (Lightning).",
+          "ready_first": "Keep both Dexterity and Intelligence up so Quarterstaff supports don't disable."
+        },
+        {
+          "stage": "Levels 14+ & Endgame",
+          "skills": "Ice Strike + Tempest Bell + Herald of Ice (Cold), OR Tempest Flurry + Tempest Bell + Herald of Thunder (Lightning).",
+          "swap_when": "Endgame target: invest Jeweller's Orbs in Ice Strike / Tempest Flurry and Tempest Bell.",
+          "ready_first": "One with the River, Martial Artistry, Whirling Assault, Perpetual Freeze / Breath of Ice."
+        }
+      ],
+      "guides": [
+        {
+          "name": "Maxroll PoE 2 Monk Build Guides (1.0)",
+          "url": "https://maxroll.gg/poe2/build-guides"
+        },
+        {
+          "name": "Mobalytics PoE 2 Monk Builds",
+          "url": "https://mobalytics.gg/poe-2/builds"
+        }
+      ]
+    },
+    {
+      "id": "witch_basic",
+      "title": "Witch — Basic Levelling Outline",
+      "class": "Witch",
+      "weapon": "sceptre",
+      "basic": true,
+      "stages": [
+        {
+          "stage": "Levels 1–20 (Basic)",
+          "skills": "Skeletal Arsonist (level 6 Spirit) + Flame Wall + Contagion / Essence Drain.",
+          "swap_when": "Specialise into Minions (Infernalist/Lich) or Chaos/Blood spells after your first Ascendancy.",
+          "ready_first": "Basic guide: look for +Spirit and +Level of Minion Skills on your Sceptre."
+        }
+      ],
+      "guides": [
+        {
+          "name": "Maxroll PoE 2 Witch Guides",
+          "url": "https://maxroll.gg/poe2/build-guides"
+        }
+      ]
+    },
+    {
+      "id": "sorceress_basic",
+      "title": "Sorceress — Basic Levelling Outline",
+      "class": "Sorceress",
+      "weapon": "wand",
+      "basic": true,
+      "stages": [
+        {
+          "stage": "Levels 1–20 (Basic)",
+          "skills": "Spark + Flame Wall + Orb of Storms.",
+          "swap_when": "Transition into Stormweaver Lightning/Archmage or Cold spells in mid-campaign.",
+          "ready_first": "Basic guide: prioritise +Level of Lightning/Spell Skills and Mana Regeneration on Wand & Focus."
+        }
+      ],
+      "guides": [
+        {
+          "name": "Maxroll PoE 2 Sorceress Guides",
+          "url": "https://maxroll.gg/poe2/build-guides"
+        }
+      ]
+    },
+    {
+      "id": "mercenary_basic",
+      "title": "Mercenary — Basic Levelling Outline",
+      "class": "Mercenary",
+      "weapon": "crossbow",
+      "basic": true,
+      "stages": [
+        {
+          "stage": "Levels 1–20 (Basic)",
+          "skills": "Starter Crossbow ammo into Galvanic Shards (level 14) + Grenades.",
+          "swap_when": "Add Shockburst Rounds for bosses and Herald of Thunder at level 10.",
+          "ready_first": "Basic guide: keep upgrading your Crossbow base for flat Physical damage."
+        }
+      ],
+      "guides": [
+        {
+          "name": "Maxroll PoE 2 Mercenary Guides",
+          "url": "https://maxroll.gg/poe2/build-guides"
+        }
+      ]
+    },
+    {
+      "id": "huntress_basic",
+      "title": "Huntress — Basic Levelling Outline",
+      "class": "Huntress",
+      "weapon": "spear",
+      "basic": true,
+      "stages": [
+        {
+          "stage": "Levels 1–20 (Basic)",
+          "skills": "Lightning Spear + melee Spear combo + Herald of Thunder (level 10).",
+          "swap_when": "Branch into Amazon Crit/Elemental or Ritualist after first Ascendancy.",
+          "ready_first": "Basic guide: upgrade your Spear frequently and keep Evasion high."
+        }
+      ],
+      "guides": [
+        {
+          "name": "Maxroll PoE 2 Huntress Guides",
+          "url": "https://maxroll.gg/poe2/build-guides"
+        }
+      ]
+    },
+    {
+      "id": "druid_basic",
+      "title": "Druid — Basic Levelling Outline",
+      "class": "Druid",
+      "weapon": "wand",
+      "basic": true,
+      "stages": [
+        {
+          "stage": "Levels 1–20 (Basic)",
+          "skills": "Starter Elemental/Nature spells or Shapeshift slams.",
+          "swap_when": "Commit to Shaman or Oracle once your first Ascendancy unlocks.",
+          "ready_first": "Basic guide: follow a dedicated Patch 1.0 Druid guide for full shapeshift scaling."
+        }
+      ],
+      "guides": [
+        {
+          "name": "Maxroll PoE 2 Druid Guides",
+          "url": "https://maxroll.gg/poe2/build-guides"
+        }
+      ]
+    }
+  ]
+}

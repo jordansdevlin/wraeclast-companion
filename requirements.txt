@@ -1,0 +1,5 @@
+pyperclip
+keyboard
+requests
+arabic-reshaper
+python-bidi

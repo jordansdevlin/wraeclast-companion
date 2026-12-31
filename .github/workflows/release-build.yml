@@ -1,0 +1,64 @@
+name: Build & Test Windows Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies and PyInstaller
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt "pyinstaller>=6.22.0"
+
+      - name: Compile check
+        run: python -m py_compile poe2_overlay.py poe2_features.py
+
+      - name: Run release and unit test suites
+        run: |
+          python tests/test_release.py
+          python tests/test_beta_languages.py
+          python tests/test_skill_guide.py
+          python tests/test_phase2.py
+          python tests/test_clickable_strip.py
+
+      - name: Build one-file Windows executable
+        run: pyinstaller --clean --noconfirm build/Wraeclast-Companion.spec
+
+      - name: Headless startup smoke test on built executable
+        shell: pwsh
+        run: |
+          $exe = Resolve-Path "dist/Wraeclast-Companion.exe"
+          $p = Start-Process -FilePath $exe -PassThru
+          Start-Sleep -Seconds 5
+          if ($p.HasExited) {
+            Write-Error "Executable exited early with code $($p.ExitCode)"
+            exit 1
+          }
+          Stop-Process -Id $p.Id -Force
+          $hash = (Get-FileHash $exe -Algorithm SHA256).Hash.ToLower()
+          "$hash  Wraeclast-Companion.exe" | Out-File -Encoding ascii "dist/Wraeclast-Companion.exe.sha256"
+          Write-Host "Smoke test passed. SHA-256: $hash"
+
+      - name: Upload release artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Wraeclast-Companion-windows
+          path: |
+            dist/Wraeclast-Companion.exe
+            dist/Wraeclast-Companion.exe.sha256

@@ -1,0 +1,60 @@
+name: Bug report
+description: Report something broken or unexpected.
+title: "[Bug] "
+labels: ["bug"]
+body:
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the tool is this about?
+      options:
+        - Prices/F5
+        - Crafting guide/F3
+        - Skill guide/F2
+        - Waystone check
+        - Currency rates
+        - Shop ledger
+        - Hotkey strip & help
+        - Settings
+        - Language/translation
+        - Loot filter add-on
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown in Settings > About, for example 0.9.0-beta.
+      placeholder: 0.9.0-beta
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: The language the overlay is using, for example English, Deutsch, or العربية.
+      placeholder: English
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: What were you doing, which key or button did you use, and what happened instead of what you expected?
+      placeholder: |
+        1. I hovered an item and pressed F5.
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Extra details
+      description: Windows version, whether you used the .exe or the Python script, copied item text, or a screenshot.
+    validations:
+      required: false

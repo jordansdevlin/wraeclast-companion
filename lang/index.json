@@ -1,0 +1,309 @@
+{
+  "languages": [
+    {
+      "code": "en",
+      "native": "English",
+      "english": "English",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "fr",
+      "native": "Français",
+      "english": "French",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "de",
+      "native": "Deutsch",
+      "english": "German",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "es",
+      "native": "Español",
+      "english": "Spanish",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "pt-BR",
+      "native": "Português (Brasil)",
+      "english": "Portuguese (Brazil)",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "ru",
+      "native": "Русский",
+      "english": "Russian",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "cyrillic"
+    },
+    {
+      "code": "ja",
+      "native": "日本語",
+      "english": "Japanese",
+      "region": "East & Southeast Asia",
+      "rtl": false,
+      "script": "japanese"
+    },
+    {
+      "code": "ko",
+      "native": "한국어",
+      "english": "Korean",
+      "region": "East & Southeast Asia",
+      "rtl": false,
+      "script": "korean"
+    },
+    {
+      "code": "th",
+      "native": "ไทย",
+      "english": "Thai",
+      "region": "East & Southeast Asia",
+      "rtl": false,
+      "script": "thai"
+    },
+    {
+      "code": "zh-Hans",
+      "native": "简体中文",
+      "english": "Chinese (Simplified)",
+      "region": "East & Southeast Asia",
+      "rtl": false,
+      "script": "cjk_sc"
+    },
+    {
+      "code": "zh-Hant",
+      "native": "繁體中文",
+      "english": "Chinese (Traditional)",
+      "region": "East & Southeast Asia",
+      "rtl": false,
+      "script": "cjk_tc"
+    },
+    {
+      "code": "tl",
+      "native": "Tagalog",
+      "english": "Tagalog",
+      "region": "East & Southeast Asia",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "vi",
+      "native": "Tiếng Việt",
+      "english": "Vietnamese",
+      "region": "East & Southeast Asia",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "id",
+      "native": "Bahasa Indonesia",
+      "english": "Indonesian",
+      "region": "East & Southeast Asia",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "ms",
+      "native": "Bahasa Melayu",
+      "english": "Malay",
+      "region": "East & Southeast Asia",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "hi",
+      "native": "हिन्दी",
+      "english": "Hindi",
+      "region": "South Asia",
+      "rtl": false,
+      "script": "indic"
+    },
+    {
+      "code": "ar",
+      "native": "العربية",
+      "english": "Arabic",
+      "region": "Middle East & North Africa",
+      "rtl": true,
+      "script": "arabic"
+    },
+    {
+      "code": "he",
+      "native": "עברית",
+      "english": "Hebrew",
+      "region": "Middle East & North Africa",
+      "rtl": true,
+      "script": "hebrew"
+    },
+    {
+      "code": "fa",
+      "native": "فارسی",
+      "english": "Persian",
+      "region": "Middle East & North Africa",
+      "rtl": true,
+      "script": "arabic"
+    },
+    {
+      "code": "tr",
+      "native": "Türkçe",
+      "english": "Turkish",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "pl",
+      "native": "Polski",
+      "english": "Polish",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "uk",
+      "native": "Українська",
+      "english": "Ukrainian",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "cyrillic"
+    },
+    {
+      "code": "it",
+      "native": "Italiano",
+      "english": "Italian",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "nl",
+      "native": "Nederlands",
+      "english": "Dutch",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "el",
+      "native": "Ελληνικά",
+      "english": "Greek",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "greek"
+    },
+    {
+      "code": "cs",
+      "native": "Čeština",
+      "english": "Czech",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "sk",
+      "native": "Slovenčina",
+      "english": "Slovak",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "hu",
+      "native": "Magyar",
+      "english": "Hungarian",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "ro",
+      "native": "Română",
+      "english": "Romanian",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "bg",
+      "native": "Български",
+      "english": "Bulgarian",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "cyrillic"
+    },
+    {
+      "code": "hr",
+      "native": "Hrvatski",
+      "english": "Croatian",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "sv",
+      "native": "Svenska",
+      "english": "Swedish",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "no",
+      "native": "Norsk",
+      "english": "Norwegian",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "da",
+      "native": "Dansk",
+      "english": "Danish",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "fi",
+      "native": "Suomi",
+      "english": "Finnish",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "ca",
+      "native": "Català",
+      "english": "Catalan",
+      "region": "Europe & Americas",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "af",
+      "native": "Afrikaans",
+      "english": "Afrikaans",
+      "region": "Africa",
+      "rtl": false,
+      "script": "latin"
+    },
+    {
+      "code": "sw",
+      "native": "Kiswahili",
+      "english": "Swahili",
+      "region": "Africa",
+      "rtl": false,
+      "script": "latin"
+    }
+  ],
+  "dropped": []
+}
